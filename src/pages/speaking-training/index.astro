@@ -1,6 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { CALENDAR_URL as calendarUrl, WEBINAR_URL, BOOKING_NOTE } from '../../config/site';
+import { CALENDAR_URL as calendarUrl, BOOKING_SERVICES, BOOKING_NOTE } from '../../config/site';
+
+const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquiry')!.href;
 ---
 
 <Layout
@@ -40,8 +42,8 @@ import { CALENDAR_URL as calendarUrl, WEBINAR_URL, BOOKING_NOTE } from '../../co
           <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7">
             Book a Call
           </a>
-          <a href={WEBINAR_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5">
-            Register for Stewarding the Shift, Nov 21
+          <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5">
+            Speaking Inquiry
           </a>
         </div>
         <p class="booking-note">{BOOKING_NOTE}</p>
@@ -70,7 +72,7 @@ import { CALENDAR_URL as calendarUrl, WEBINAR_URL, BOOKING_NOTE } from '../../co
               absorbs the cost.
             </p>
             <div class="flex flex-wrap justify-center gap-3">
-              <a href={WEBINAR_URL} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm">Register for Stewarding the Shift, Nov 21</a>
+              <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm">Speaking Inquiry</a>
               <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-outline-teal !text-sm">Book a Call</a>
             </div>
             <p class="booking-note">{BOOKING_NOTE}</p>
@@ -138,8 +140,8 @@ import { CALENDAR_URL as calendarUrl, WEBINAR_URL, BOOKING_NOTE } from '../../co
         <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">
           Book a Call →
         </a>
-        <a href={WEBINAR_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-4 !px-8">
-          Register for Stewarding the Shift, Nov 21
+        <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-4 !px-8">
+          Speaking Inquiry
         </a>
       </div>
       <p class="booking-note">{BOOKING_NOTE}</p>
