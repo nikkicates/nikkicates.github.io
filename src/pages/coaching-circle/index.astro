@@ -1,23 +1,24 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import RateSwitch from '../../components/RateSwitch.astro';
 import {
+  COACHING_CIRCLE_FULL_RATE_STARTS,
   COACHING_CIRCLE_FOUNDING_FULL_URL,
   COACHING_CIRCLE_FOUNDING_PLAN_URL,
+  COACHING_CIRCLE_FULL_URL,
+  COACHING_CIRCLE_PLAN_URL,
   COACHING_CIRCLE_UPDATES_URL,
 } from '../../config/site';
 
 // Leader Coaching Circle preview page. Copy is a draft for Nikki's review.
-// Time-bound: the founding rate ends December 31, 2026. After that date, update the pricing
-// block and swap the buttons to the full-price Kit products (see src/config/site.ts).
+// Founding-rate content (data-rate="founding") shows through December 31, 2026. Full-rate content
+// (data-rate="full") shows from January 1, 2027, Eastern time. See components/RateSwitch.astro.
 // Facts only: no outcomes, testimonials or statistics on this page.
 
-const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
+const fullRate = Date.now() >= Date.parse(COACHING_CIRCLE_FULL_RATE_STARTS);
+const showFounding = !fullRate;
 
-const details = [
-  { label: 'Format', value: '8-week small-group training and coaching circle' },
-  { label: 'First circle', value: 'Starts February 2027' },
-  { label: 'Founding rate', value: '$800 through December 31, 2026' },
-];
+const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
 ---
 
 <Layout
@@ -31,7 +32,8 @@ const details = [
   <!-- HERO -->
   <section class="section-pad" style="background: radial-gradient(ellipse at 20% 20%, #0d2a45 0%, #06111f 60%);">
     <div class="container-mid text-center">
-      <span class="st-tag mb-4 inline-flex">Founding rate through December 31, 2026</span>
+      <span data-rate="founding" hidden={!showFounding} class="st-tag mb-4 inline-flex">Founding rate through December 31, 2026</span>
+      <span data-rate="full" hidden={showFounding} class="st-tag mb-4 inline-flex">First circle starts February 2027</span>
       <h1 class="font-heading text-3xl md:text-5xl text-light mb-5 leading-tight">
         Leader Coaching Circle
       </h1>
@@ -43,12 +45,22 @@ const details = [
       </p>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto">
-        {details.map((d) => (
-          <div class="card text-center !py-4 !px-3">
-            <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">{d.label}</p>
-            <p class="text-light text-sm leading-snug">{d.value}</p>
-          </div>
-        ))}
+        <div class="card text-center !py-4 !px-3">
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Format</p>
+          <p class="text-light text-sm leading-snug">8-week small-group training and coaching circle</p>
+        </div>
+        <div class="card text-center !py-4 !px-3">
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">First circle</p>
+          <p class="text-light text-sm leading-snug">Starts February 2027</p>
+        </div>
+        <div data-rate="founding" hidden={!showFounding} class="card text-center !py-4 !px-3">
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Founding rate</p>
+          <p class="text-light text-sm leading-snug">$800 through December 31, 2026</p>
+        </div>
+        <div data-rate="full" hidden={showFounding} class="card text-center !py-4 !px-3">
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Investment</p>
+          <p class="text-light text-sm leading-snug">$1,000</p>
+        </div>
       </div>
     </div>
   </section>
@@ -86,28 +98,53 @@ const details = [
   <!-- ENROLL -->
   <section id="enroll" class="section-pad scroll-mt-28 bg-[#0c1525] border-y border-border">
     <div class="container-narrow text-center">
-      <span class="st-tag mb-4 inline-flex">Founding rate</span>
-      <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">Join the first circle</h2>
-      <p class="text-muted text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto">
-        The first circle starts February 2027. Leaders who enroll by December 31, 2026 receive the founding rate.
-      </p>
 
-      <div class="card !p-6 md:!p-8 mb-8">
-        <p class="text-muted text-base mb-1">Regular price <span class="line-through">$1,000</span></p>
-        <p class="font-heading text-5xl text-light font-bold mb-1">$800</p>
-        <p class="text-teal font-semibold mb-6">Founding rate, 20% off, for leaders who enroll by December 31, 2026</p>
-
-        <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
-          <a href={COACHING_CIRCLE_FOUNDING_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-            Pay in full $800<span class="sr-only"> (opens in a new tab)</span>
-          </a>
-          <a href={COACHING_CIRCLE_FOUNDING_PLAN_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-            2 payments, $800 total<span class="sr-only"> (opens in a new tab)</span>
-          </a>
-        </div>
-        <p class="text-sm">
-          <a href={COACHING_CIRCLE_UPDATES_URL} target="_blank" rel="noopener noreferrer" class="text-teal underline hover:text-light transition-colors">Not ready yet? Get updates<span class="sr-only"> (opens in a new tab)</span></a>
+      <!-- Founding rate: through December 31, 2026 -->
+      <div data-rate="founding" hidden={!showFounding}>
+        <span class="st-tag mb-4 inline-flex">Founding rate</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">Join the first circle</h2>
+        <p class="text-muted text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto">
+          The first circle starts February 2027. Leaders who enroll by December 31, 2026 receive the founding rate.
         </p>
+        <div class="card !p-6 md:!p-8 mb-8">
+          <p class="text-muted text-base mb-1">Regular price <span class="line-through">$1,000</span></p>
+          <p class="font-heading text-5xl text-light font-bold mb-1">$800</p>
+          <p class="text-teal font-semibold mb-6">Founding rate, 20% off, for leaders who enroll by December 31, 2026</p>
+          <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
+            <a href={COACHING_CIRCLE_FOUNDING_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
+              Pay in full $800<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <a href={COACHING_CIRCLE_FOUNDING_PLAN_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
+              2 monthly payments of $400<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </div>
+          <p class="text-sm">
+            <a href={COACHING_CIRCLE_UPDATES_URL} target="_blank" rel="noopener noreferrer" class="text-teal underline hover:text-light transition-colors">Not ready yet? Get updates<span class="sr-only"> (opens in a new tab)</span></a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Full rate: from January 1, 2027 -->
+      <div data-rate="full" hidden={showFounding}>
+        <span class="st-tag mb-4 inline-flex">Enroll</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">Join the first circle</h2>
+        <p class="text-muted text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto">
+          The first circle starts February 2027.
+        </p>
+        <div class="card !p-6 md:!p-8 mb-8">
+          <p class="font-heading text-5xl text-light font-bold mb-6">$1,000</p>
+          <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
+            <a href={COACHING_CIRCLE_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
+              Pay in full $1,000<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            <a href={COACHING_CIRCLE_PLAN_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
+              2 monthly payments of $500<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </div>
+          <p class="text-sm">
+            <a href={COACHING_CIRCLE_UPDATES_URL} target="_blank" rel="noopener noreferrer" class="text-teal underline hover:text-light transition-colors">Not ready yet? Get updates<span class="sr-only"> (opens in a new tab)</span></a>
+          </p>
+        </div>
       </div>
 
       <div class="space-y-4 text-left max-w-xl mx-auto">
@@ -115,7 +152,7 @@ const details = [
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">A small group</p>
           <p class="text-light text-sm leading-relaxed">If fewer than three leaders have enrolled one week before the start date, I'll move the date or refund you.</p>
         </div>
-        <div class="card !py-4 !px-5">
+        <div data-rate="founding" hidden={!showFounding} class="card !py-4 !px-5">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">What founding members agree to</p>
           <p class="text-light text-sm leading-relaxed">Founding members agree to share feedback and a testimonial at Week 8.</p>
         </div>
@@ -123,4 +160,5 @@ const details = [
     </div>
   </section>
 
+  <RateSwitch />
 </Layout>

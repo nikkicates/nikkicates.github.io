@@ -1,0 +1,18 @@
+---
+import { COACHING_CIRCLE_FULL_RATE_STARTS } from '../config/site';
+
+// Shows founding-rate or full-rate content for the Leader Coaching Circle.
+// Mark content with data-rate="founding" or data-rate="full". The build hides whichever set is
+// out of date, and this script re-checks the date in the visitor's browser, so the switch happens
+// at midnight Eastern on January 1, 2027 even if the site is not rebuilt.
+// Include this component once on any page that uses data-rate.
+---
+<script is:inline define:vars={{ cutoff: COACHING_CIRCLE_FULL_RATE_STARTS }}>
+  (function () {
+    var full = Date.now() >= Date.parse(cutoff);
+    document.querySelectorAll('[data-rate]').forEach(function (el) {
+      var show = el.getAttribute('data-rate') === (full ? 'full' : 'founding');
+      if (show) el.removeAttribute('hidden'); else el.setAttribute('hidden', '');
+    });
+  })();
+</script>

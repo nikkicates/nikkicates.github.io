@@ -1,7 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import StarterSheetSignup from '../components/StarterSheetSignup.astro';
-import { CALENDAR_URL, BOOKING_NOTE } from '../config/site';
+import RateSwitch from '../components/RateSwitch.astro';
+import { CALENDAR_URL, BOOKING_NOTE, COACHING_CIRCLE_FULL_RATE_STARTS } from '../config/site';
+
+const coachingFounding = Date.now() < Date.parse(COACHING_CIRCLE_FULL_RATE_STARTS);
 ---
 
 <Layout
@@ -443,7 +446,7 @@ import { CALENDAR_URL, BOOKING_NOTE } from '../config/site';
 
 
   <!-- ─── LEADER COACHING CIRCLE CALLOUT ─────────────── -->
-  <!-- Founding rate is time-bound: update this line after December 31, 2026. -->
+  <!-- The founding-rate line switches automatically on January 1, 2027 (components/RateSwitch.astro). -->
   <section class="py-16 bg-[#0c1525] border-y border-border">
     <div class="container-mid text-center animate-on-scroll">
       <span class="st-tag mb-4 inline-flex">Leader Coaching Circle</span>
@@ -451,7 +454,8 @@ import { CALENDAR_URL, BOOKING_NOTE } from '../config/site';
       <p class="text-muted text-base md:text-lg leading-relaxed mb-3 max-w-2xl mx-auto">
         An 8-week small-group training and coaching circle for solo leaders of small nonprofits, small ministries and mission-driven businesses who need to grow their own confidence with AI first.
       </p>
-      <p class="text-teal-DEFAULT font-semibold mb-8 mx-auto">First circle starts February 2027. Founding rate for leaders who enroll by December 31, 2026.</p>
+      <p data-rate="founding" hidden={!coachingFounding} class="text-teal-DEFAULT font-semibold mb-8 mx-auto">First circle starts February 2027. Founding rate for leaders who enroll by December 31, 2026.</p>
+      <p data-rate="full" hidden={coachingFounding} class="text-teal-DEFAULT font-semibold mb-8 mx-auto">First circle starts February 2027.</p>
       <a href="/coaching-circle/" class="btn-teal text-base !py-3.5 !px-8">See the Coaching Circle</a>
     </div>
   </section>
@@ -572,4 +576,5 @@ import { CALENDAR_URL, BOOKING_NOTE } from '../config/site';
     </div>
   </section>
 
+  <RateSwitch />
 </Layout>
