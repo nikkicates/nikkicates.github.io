@@ -1,10 +1,7 @@
 // Shared links used across pages. Change a value here and every page picks it up.
 
-// Zoom registration page for the Nov 21, 2026 webinar. Registrants receive the join link from Zoom
-// after signing up, so only publish this registration link, never the meeting join link.
-export const WEBINAR_URL = 'https://us06web.zoom.us/meeting/register/2WP14MX2TeCxR2VWrqccYg';
-
-// Event page and downloadable agenda for the Nov 21, 2026 webinar.
+// Past-event page and downloadable agenda for the Nov 21, 2026 Stewarding the Shift webinar.
+// The Zoom registration link was removed after the event.
 export const WEBINAR_PAGE = '/webinar/';
 export const WEBINAR_AGENDA_URL = '/downloads/stewarding-the-shift-agenda.pdf';
 
@@ -15,6 +12,15 @@ export const KIT_FORM_ID = '10181749';
 export const KIT_FORM_ACTION = `https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions`;
 export const AI_STARTER_LAB_PAGE = '/ai-starter-lab/';
 export const AI_STARTER_LAB_TOOL = '/ai-starter-lab/lab/';
+
+// First AI Policy starter sheet: the free public sign-up on the homepage and /starter-sheet/.
+// Posts to its own Kit form (uid 9b0643b8a8), separate from the AI Starter Lab form above,
+// so the starter sheet sign-up never sends people the Lab. Kit emails the PDF and adds them
+// to the weekly email. STARTER_SHEET_KIT_FORM_ID is the number in that form's embed code
+// (app.kit.com/forms/<ID>/subscriptions). Kit form name: "First AI Policy Starter Sheet".
+export const STARTER_SHEET_KIT_FORM_ID = '10264483';
+export const STARTER_SHEET_FORM_ACTION = `https://app.kit.com/forms/${STARTER_SHEET_KIT_FORM_ID}/subscriptions`;
+export const STARTER_SHEET_PAGE = '/starter-sheet/';
 
 // Microsoft Bookings page (discovery calls, speaking inquiries, and other appointments).
 export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/';

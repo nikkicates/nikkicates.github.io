@@ -1,7 +1,9 @@
 ---
 // Personal hub (QR-code destination). Keep this URL: printed QR codes point here.
 // Standalone on purpose: it does not use Layout.astro, so no site header, nav, or footer appear here.
-import { CALENDAR_URL, BOOKING_NOTE, CONTACT_EMAIL, WEBINAR_URL } from '../../config/site';
+import { CALENDAR_URL, BOOKING_NOTE, CONTACT_EMAIL, BOOKING_SERVICES } from '../../config/site';
+
+const SPEAKING_INQUIRY_URL = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquiry')!.href;
 
 const SITE = 'https://strategictransformations.net';
 const canonicalURL = `${SITE}/structural-burnout/nexus/`;
@@ -100,9 +102,9 @@ const contactRow = [
           <span>Book a Call</span>
         </a>
         <p class="note">{BOOKING_NOTE}</p>
-        <a href={WEBINAR_URL} class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+        <a href={SPEAKING_INQUIRY_URL} class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
           <Fragment set:html={svg('mic')} />
-          <span>Register for Stewarding the Shift, Nov 21</span>
+          <span>Speaking Inquiry</span>
         </a>
       </section>
 

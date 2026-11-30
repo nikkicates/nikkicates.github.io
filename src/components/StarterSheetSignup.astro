@@ -1,0 +1,46 @@
+---
+import { STARTER_SHEET_FORM_ACTION } from '../config/site';
+
+// Sign-up for the free First AI Policy starter sheet. Used on the homepage and on /starter-sheet/.
+// Posts straight to Kit, like the AI Starter Lab form. Kit sends the PDF and adds the subscriber
+// to the weekly email. Intentionally does not link to the AI Starter Lab, which stays the gift
+// for webinar attendees and discovery call bookers.
+interface Props {
+  id?: string;
+  headingLevel?: 'h1' | 'h2';
+}
+const { id = 'starter-sheet', headingLevel = 'h2' } = Astro.props;
+const Heading = headingLevel;
+const inputId = `${id}-email`;
+---
+
+<section id={id} class="section-pad scroll-mt-28" style="background: radial-gradient(ellipse at 20% 20%, #0d2a45 0%, #06111f 60%);">
+  <div class="container-mid">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+
+      <div class="text-center lg:text-left">
+        <span class="st-tag mb-4 inline-flex">Free starter sheet</span>
+        <Heading class="font-heading text-3xl md:text-4xl text-light mb-5 leading-tight">
+          Get your First AI Policy starter sheet
+        </Heading>
+        <p class="text-muted text-base md:text-lg leading-relaxed max-w-md mx-auto lg:mx-0">
+          A free gift from Strategic Transformations Readiness Group. Start your organization's AI policy with clarity, integrity and care, even if you're beginning from zero.
+        </p>
+      </div>
+
+      <div class="card !p-6 md:!p-8">
+        <form action={STARTER_SHEET_FORM_ACTION} method="post" class="space-y-5">
+          <div class="form-group">
+            <label class="form-label" for={inputId}>Email</label>
+            <input class="form-input" type="email" id={inputId} name="email_address" autocomplete="email" required />
+          </div>
+          <button type="submit" class="btn-teal w-full justify-center text-base !py-3.5">Send me the starter sheet</button>
+          <p class="text-muted text-xs leading-relaxed text-center">
+            You'll also get my weekly email with highlights from The UNMASK Report and Unbothered Insights. Unsubscribe anytime.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
