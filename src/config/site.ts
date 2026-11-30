@@ -32,8 +32,8 @@ export const COACHING_CIRCLE_FOUNDING_FULL_URL = 'https://strategic-transformati
 export const COACHING_CIRCLE_FOUNDING_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-founding-plan';
 export const COACHING_CIRCLE_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle';
 export const COACHING_CIRCLE_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-plan';
-// "Not ready yet? Get updates" goes to the First AI Policy Starter Sheet Kit form (uid 9b0643b8a8).
-export const COACHING_CIRCLE_UPDATES_URL = 'https://strategic-transformations-readiness-group.kit.com/9b0643b8a8';
+// "Not ready yet? Get updates" goes to the Kit form "Leader Coaching Circle Updates" (uid 297cf8df49).
+export const COACHING_CIRCLE_UPDATES_URL = 'https://strategic-transformations-readiness-group.kit.com/297cf8df49';
 
 // Microsoft Bookings page (discovery calls, speaking inquiries, and other appointments).
 export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/';
