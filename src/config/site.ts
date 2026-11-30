@@ -22,6 +22,15 @@ export const STARTER_SHEET_KIT_FORM_ID = '10264483';
 export const STARTER_SHEET_FORM_ACTION = `https://app.kit.com/forms/${STARTER_SHEET_KIT_FORM_ID}/subscriptions`;
 export const STARTER_SHEET_PAGE = '/starter-sheet/';
 
+// Leader Coaching Circle (/coaching-circle/). Founding-rate Kit products, valid for enrollments
+// through December 31, 2026. After that date, swap these for the full-price products
+// (leader-coaching-circle and leader-coaching-circle-plan in Kit) and update the page copy.
+export const COACHING_CIRCLE_PAGE = '/coaching-circle/';
+export const COACHING_CIRCLE_FOUNDING_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-founding';
+export const COACHING_CIRCLE_FOUNDING_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-founding-plan';
+// "Not ready yet? Get updates" goes to the First AI Policy Starter Sheet Kit form (uid 9b0643b8a8).
+export const COACHING_CIRCLE_UPDATES_URL = 'https://strategic-transformations-readiness-group.kit.com/9b0643b8a8';
+
 // Microsoft Bookings page (discovery calls, speaking inquiries, and other appointments).
 export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/';
 
