@@ -3,8 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import RateSwitch from '../../components/RateSwitch.astro';
 import {
   READINESS_CIRCLE_FULL_RATE_STARTS,
-  READINESS_CIRCLE_FOUNDING_FULL_URL,
-  READINESS_CIRCLE_FOUNDING_PLAN_URL,
+  READINESS_CIRCLE_DISCOVERY_CALL_URL,
   READINESS_CIRCLE_FULL_URL,
   READINESS_CIRCLE_PLAN_URL,
   READINESS_CIRCLE_UPDATES_URL,
@@ -104,18 +103,18 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
         <span class="st-tag mb-4 inline-flex">Founding rate</span>
         <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">Join the first circle</h2>
         <p class="text-muted text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto">
-          The first circle starts February 2027. Leaders who enroll by December 31, 2026 receive the founding rate.
+          The first circle starts February 2027. Leaders who book a discovery call by December 31, 2026 receive the founding rate.
         </p>
         <div class="card !p-6 md:!p-8 mb-8">
           <p class="text-muted text-base mb-1">Regular price <span class="line-through">$1,000</span></p>
           <p class="font-heading text-5xl text-light font-bold mb-1">$800</p>
-          <p class="text-teal font-semibold mb-6">Founding rate, 20% off, for leaders who enroll by December 31, 2026</p>
+          <p class="text-teal font-semibold mb-6">Founding rate, 20% off, for leaders who book a discovery call by December 31, 2026</p>
+          <p class="text-muted text-base leading-relaxed text-center mb-6 max-w-xl mx-auto">
+            Online enrollment for the Leader Readiness Circle opens soon. Until then, your way in is a discovery call with me. Book your call by December 31, 2026, and I'll hold your founding seat at $800, 20% off the $1,000 regular price. When enrollment opens, I'll send you your payment link myself, and your founding rate stays yours for 7 days from that email.
+          </p>
           <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
-            <a href={READINESS_CIRCLE_FOUNDING_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-              Pay in full $800<span class="sr-only"> (opens in a new tab)</span>
-            </a>
-            <a href={READINESS_CIRCLE_FOUNDING_PLAN_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-              2 monthly payments of $400<span class="sr-only"> (opens in a new tab)</span>
+            <a href={READINESS_CIRCLE_DISCOVERY_CALL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
+              Book a call to hold my seat<span class="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
           <p class="text-sm">
