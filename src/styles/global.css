@@ -213,5 +213,5 @@ p { max-width: 68ch; }
   h2 { font-size: clamp(1.5rem, 6vw, 2.5rem); }
 }
 
-/* Founding-rate switch (Leader Coaching Circle): keep [hidden] winning over display utilities. */
+/* Founding-rate switch (Leader Readiness Circle): keep [hidden] winning over display utilities. */
 [data-rate][hidden] { display: none !important; }

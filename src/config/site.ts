@@ -22,18 +22,18 @@ export const STARTER_SHEET_KIT_FORM_ID = '10264483';
 export const STARTER_SHEET_FORM_ACTION = `https://app.kit.com/forms/${STARTER_SHEET_KIT_FORM_ID}/subscriptions`;
 export const STARTER_SHEET_PAGE = '/starter-sheet/';
 
-// Leader Coaching Circle (/coaching-circle/). The founding rate ($800) runs through December 31, 2026.
-// From COACHING_CIRCLE_FULL_RATE_STARTS (midnight January 1, 2027, Eastern time) the page and the
+// Leader Readiness Circle (/readiness-circle/; the old /coaching-circle/ URL redirects here). The founding rate ($800) runs through December 31, 2026.
+// From READINESS_CIRCLE_FULL_RATE_STARTS (midnight January 1, 2027, Eastern time) the page and the
 // homepage section switch to the full-rate products automatically: at build time, and in the
 // visitor's browser (components/RateSwitch.astro), so no rebuild is needed on the day.
-export const COACHING_CIRCLE_FULL_RATE_STARTS = '2027-01-01T00:00:00-05:00';
-export const COACHING_CIRCLE_PAGE = '/coaching-circle/';
-export const COACHING_CIRCLE_FOUNDING_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-founding';
-export const COACHING_CIRCLE_FOUNDING_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-founding-plan';
-export const COACHING_CIRCLE_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle';
-export const COACHING_CIRCLE_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-coaching-circle-plan';
-// "Not ready yet? Get updates" goes to the Kit form "Leader Coaching Circle Updates" (uid 297cf8df49).
-export const COACHING_CIRCLE_UPDATES_URL = 'https://strategic-transformations-readiness-group.kit.com/297cf8df49';
+export const READINESS_CIRCLE_FULL_RATE_STARTS = '2027-01-01T00:00:00-05:00';
+export const READINESS_CIRCLE_PAGE = '/readiness-circle/';
+export const READINESS_CIRCLE_FOUNDING_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle-founding';
+export const READINESS_CIRCLE_FOUNDING_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle-founding-plan';
+export const READINESS_CIRCLE_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle';
+export const READINESS_CIRCLE_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle-plan';
+// "Not ready yet? Get updates" goes to this program's Kit updates form (uid 297cf8df49).
+export const READINESS_CIRCLE_UPDATES_URL = 'https://strategic-transformations-readiness-group.kit.com/297cf8df49';
 
 // Microsoft Bookings page (discovery calls, speaking inquiries, and other appointments).
 export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/';
