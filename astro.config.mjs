@@ -12,10 +12,12 @@ export default defineConfig({
     '/bootcamp': '/speaking-training/',
     '/strategic-reset': '/',
     '/strategic-reset/quiz': '/',
+    // Leader Coaching Circle was renamed Leader Readiness Circle on Dec 1, 2026.
+    '/coaching-circle': '/readiness-circle/',
   },
   integrations: [
     tailwind(),
     // /ai-starter-lab/lab/ lives in public/ as a standalone file, so the sitemap never sees it.
-    sitemap({ filter: (page) => !page.includes('/bootcamp') && !page.includes('/strategic-reset') && !page.includes('/thank-you') && !page.includes('/ai-starter-lab/thanks') }),
+    sitemap({ filter: (page) => !page.includes('/bootcamp') && !page.includes('/coaching-circle') && !page.includes('/strategic-reset') && !page.includes('/thank-you') && !page.includes('/ai-starter-lab/thanks') }),
   ],
 });
