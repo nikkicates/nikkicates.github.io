@@ -30,6 +30,8 @@ export const READINESS_CIRCLE_FULL_RATE_STARTS = '2027-01-01T00:00:00-05:00';
 export const READINESS_CIRCLE_PAGE = '/readiness-circle/';
 export const READINESS_CIRCLE_FOUNDING_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle-founding';
 export const READINESS_CIRCLE_FOUNDING_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle-founding-plan';
+// Founding-rate seats are held through a discovery call until online enrollment opens.
+export const READINESS_CIRCLE_DISCOVERY_CALL_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/s/LBqZask5FE-Bm1Z03hX-4A2?ismsaljsauthenabled';
 export const READINESS_CIRCLE_FULL_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle';
 export const READINESS_CIRCLE_PLAN_URL = 'https://strategic-transformations-readiness-group.kit.com/products/leader-readiness-circle-plan';
 // "Not ready yet? Get updates" goes to this program's Kit updates form (uid 297cf8df49).
