@@ -1,16 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import StarterSheetSignup from '../components/StarterSheetSignup.astro';
-import RateSwitch from '../components/RateSwitch.astro';
-import { CALENDAR_URL, BOOKING_NOTE, READINESS_CIRCLE_FULL_RATE_STARTS } from '../config/site';
-
-const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STARTS);
+import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
 ---
 
 <Layout
   title="Strategic Transformations Readiness Group | Ethical AI Readiness and Governance for Mission-Driven Organizations"
   fullTitle
-  description="Strategic Transformations Readiness Group: Ethical AI readiness and governance for mission-driven organizations. Nikki Cates equips mission-driven and faith-based organizations to prepare their people for AI."
+  description="Strategic Transformations Readiness Group: Ethical AI readiness and governance for mission-driven organizations. Readiness training, Digital Readiness projects, and the frameworks behind them for nonprofits, faith-based organizations, small businesses with a mission, and seasoned professionals."
   section="st"
   accentColor="teal"
 >
@@ -42,23 +39,23 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
           </h1>
 
           <p class="font-body text-teal-DEFAULT text-lg font-semibold italic leading-relaxed mb-6 max-w-2xl mx-auto animate-on-scroll" style="animation-delay:0.1s">
-            Strategic Transformations Readiness Group equips international mission-driven and faith-based organizations to redesign the human side of the Human x AI workforce, so they retain their best people, protect the trust they have earned, and reduce risk in the age of AI.
+            Strategic Transformations Readiness Group helps mission-driven leaders, their teams and their organizations get ready for AI and use it with care.
           </p>
 
           <p class="font-body text-base text-muted leading-relaxed mb-10 max-w-2xl mx-auto animate-on-scroll" style="animation-delay:0.2s">
-            The work starts with Stewarding the Shift, readiness training for your board, leaders, staff, and volunteers, delivered as a keynote, a team training, or a board briefing.
+            We offer readiness training, Digital Readiness projects from strategy to handoff, and the frameworks behind the work. You have one point of contact from the first conversation on.
           </p>
 
           <div class="flex flex-wrap justify-center gap-4 mb-3 animate-on-scroll" style="animation-delay:0.25s">
-            <a href="#starter-sheet" class="btn-teal text-base !py-3.5 !px-7">
-              Get the free starter sheet
+            <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7">
+              {DISCOVERY_LABEL}
               <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
             </a>
-            <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5">
-              Book a Call
+            <a href="#starter-sheet" class="btn-outline-teal text-base !py-3.5">
+              Get the free starter sheet
             </a>
           </div>
-          <p class="booking-note mb-12">{BOOKING_NOTE}</p>
+          <div class="mb-12"></div>
 
           <!-- Social proof bar -->
           <div class="flex flex-wrap justify-center gap-6 animate-on-scroll" style="animation-delay:0.3s">
@@ -105,7 +102,7 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
           <div class="grid grid-cols-2 gap-3">
             {[
               { icon: '🎖️', label: 'Army Veteran' },
-              { icon: '✍🏾', label: 'Womanist Scholar' },
+              { icon: '🧭', label: 'Ethical AI Strategist' },
               { icon: '📖', label: 'Published Author' },
               { icon: '🌍', label: 'Keynote Speaker' },
             ].map((item) => (
@@ -208,7 +205,7 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
         <p class="text-muted text-sm mb-6 max-w-lg mx-auto">
           Before you add more technology, find out whether your people, decision rights, and policies can carry it.
         </p>
-        <a href="#how-we-work" class="btn-teal">See How the Work Works →</a>
+        <a href="#what-we-do" class="btn-teal">See What We Do →</a>
       </div>
     </div>
   </section>
@@ -217,10 +214,10 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
   <!-- ─── PHOTO BREAK ───────────────────────────────── -->
   <div class="w-full h-56 md:h-72 overflow-hidden">
     <img
-      src="/images/home/inclusive-workspace.jpg"
-      alt="Diverse inclusive team working together in a modern open office environment"
+      src="/images/bootcamp/diverse-women-team.jpg"
+      alt="Four women of different backgrounds standing together in an office, smiling"
       class="w-full h-full object-cover opacity-75"
-      style="object-position: center 30%;"
+      style="object-position: center 22%;"
       loading="lazy"
     />
   </div>
@@ -260,105 +257,166 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
   </section>
 
 
-   <!-- ─── PHOTO BREAK 2 ─────────────────────────────── -->
-  <div class="w-full h-56 md:h-72 overflow-hidden">
-    <img
-      src="/images/bootcamp/modern-inclusive-office.jpg"
-      alt="Diverse professionals working in a modern inclusive open-plan office"
-      class="w-full h-full object-cover opacity-75"
-      style="object-position: center 25%;"
-      loading="lazy"
-    />
-  </div>
-
-  <!-- ─── WHO WE SERVE / HOW WE WORK ──────────── -->
-  <section id="how-we-work" class="section-pad bg-[#0c1525] scroll-mt-28">
+  <!-- ─── WHO WE SERVE ──────────────────────────────── -->
+  <section id="who-we-serve" class="section-pad bg-[#0c1525] scroll-mt-28">
     <div class="container-wide">
       <div class="text-center mb-12 animate-on-scroll">
         <span class="st-tag mb-4 inline-flex">Who We Serve</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Built for organizations that carry a mission and a team.</h2>
-        <p class="text-muted text-sm mt-3 max-w-md mx-auto">
-          Strategic Transformations Readiness Group partners with mission-driven and faith-based organizations preparing their people for AI.
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Built for leaders who carry a mission.</h2>
+        <p class="text-muted text-sm mt-3 max-w-lg mx-auto">
+          We work with mission-driven leaders, their teams and their organizations.
         </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
-        {[
-          {
-            label: 'Nonprofits and 501(c)(3)s',
-            badge: 'Mission-Driven',
-            desc: 'Organizations preparing staff, volunteers, and boards for AI while protecting the trust of the people they serve.',
-          },
-          {
-            label: 'Faith-Based Businesses and Institutions',
-            badge: 'Values-Led',
-            desc: 'Organizations whose values shape how they work and who want AI decisions to reflect those values.',
-          },
-          {
-            label: 'Churches and Church Bodies',
-            badge: 'Faith Communities',
-            desc: 'Congregations, ministries, and church bodies that want clear guidelines for responsible AI use.',
-          },
-        ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-3 animate-on-scroll">
-            <div class="flex items-center justify-between mb-1">
-              <span class="st-tag">{item.badge}</span>
-            </div>
-            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
-            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-
-      <div class="text-center animate-on-scroll">
-        <p class="font-body text-xs font-bold uppercase tracking-widest text-muted mb-4 mx-auto">Who we work with</p>
-        <div class="flex flex-wrap justify-center gap-3">
-          {['Boards', 'Executive Directors and Pastors', 'Executive Teams', 'Staff', 'Contractors', 'Volunteers'].map((who) => (
-            <span class="st-tag">{who}</span>
-          ))}
-        </div>
-      </div>
-
-      <div class="text-center mt-16 mb-10 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">How We Work</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">One path, four steps.</h2>
-        <p class="text-muted text-sm mt-3 max-w-md mx-auto">Every engagement begins with a discovery call.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
         {[
           {
+            label: 'Nonprofits',
+            badge: 'Mission-Driven',
+            desc: 'Teams preparing staff, volunteers and boards for AI while protecting the trust of the people they serve.',
+          },
+          {
+            label: 'Faith-Based Organizations',
+            badge: 'Values-Led',
+            desc: 'Churches, ministries and faith-based institutions that want their AI decisions to reflect their values.',
+          },
+          {
+            label: 'Small Businesses with a Mission',
+            badge: 'Purpose-Led',
+            desc: 'Owners who want to use AI to serve people well, with clear rules for how it gets used.',
+          },
+          {
+            label: 'Seasoned Professionals',
+            badge: 'Vision-Led',
+            desc: 'You have a vision for using technology in your work, and you would rather skip the learning curve. We help you get there.',
+          },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+            <span class="st-tag mx-auto">{item.badge}</span>
+            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── WHAT WE DO ────────────────────────────────── -->
+  <section id="what-we-do" class="section-pad scroll-mt-28">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">What We Do</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Three ways we help, under one roof.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {[
+          {
             num: '01',
-            label: 'Stewarding the Shift',
-            desc: 'Readiness training for your people, delivered as a keynote, a team training, or a board briefing.',
+            label: 'Methods and Training',
+            desc: 'Stewarding the Shift readiness training for organizations, the Leader Readiness Circle for individual leaders, and keynotes and briefings.',
+            href: '/speaking-training/',
+            cta: 'Speaking & Training',
           },
           {
             num: '02',
-            label: 'Structural Review',
-            desc: 'We look at where strain sits, who carries it, and where AI is about to land on it.',
+            label: 'Digital Readiness Projects',
+            desc: 'Digital presence and AI readiness projects, from strategy to handoff. Every project includes ethical AI governance, such as AI guardrails and a disclosure policy your team can follow.',
+            href: '/services/',
+            cta: 'See Services',
           },
           {
             num: '03',
-            label: 'Governance and Policy',
-            desc: 'Clear decision rights, a written AI policy built on the principles of responsible AI, and a human in the loop at every level.',
-          },
-          {
-            num: '04',
-            label: 'Fractional Support',
-            desc: 'Ongoing support so your team acts on the roadmap and the structure holds.',
+            label: 'IP and Frameworks',
+            desc: 'The UNMASK books and frameworks behind the work, so your leaders can keep learning after we finish.',
+            href: '/books/',
+            cta: 'See the Books',
           },
         ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-3 animate-on-scroll">
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
             <span class="font-heading text-3xl text-teal-DEFAULT/30 font-bold leading-none">{item.num}</span>
-            <p class="font-heading text-teal-DEFAULT text-xl font-bold">{item.label}</p>
-            <p class="text-muted text-sm leading-relaxed">{item.desc}</p>
+            <h3 class="font-heading text-teal-DEFAULT text-xl font-bold">{item.label}</h3>
+            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
+            <a href={item.href} class="text-teal-DEFAULT text-sm font-semibold hover:text-light transition-colors">{item.cta} →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── PROJECT TIERS ─────────────────────────────── -->
+  <section id="how-we-work" class="section-pad bg-[#0c1525] scroll-mt-28">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">How Projects Work</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Two ways to work with us on a project.</h2>
+        <p class="text-muted text-sm mt-3 max-w-lg mx-auto">
+          Either way, STRG is your single point of contact from the first conversation on.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+        {[
+          {
+            tier: 'Tier 1',
+            label: 'Project and Handoff',
+            desc: 'We build it. Then we train your team to run it.',
+          },
+          {
+            tier: 'Tier 2',
+            label: 'Project and Managed Operations',
+            desc: 'We build it. Then STRG manages the ongoing operations for you.',
+          },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+            <span class="st-tag mx-auto">{item.tier}</span>
+            <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            <p class="text-light text-base leading-relaxed">{item.desc}</p>
           </div>
         ))}
       </div>
 
+      <div class="max-w-2xl mx-auto mt-8 p-5 rounded-md border border-teal-DEFAULT/30 bg-teal-DEFAULT/5 text-center animate-on-scroll">
+        <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-DEFAULT mb-2">Ethical AI governance in every project</p>
+        <p class="text-light text-sm leading-relaxed mx-auto">
+          Every project comes with AI guardrails and a disclosure policy, so your people know how AI is used and the people you serve can trust it.
+        </p>
+      </div>
+
       <div class="text-center mt-10 animate-on-scroll">
-        <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">Book a Call →</a>
-        <p class="booking-note">{BOOKING_NOTE}</p>
+        <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">{DISCOVERY_LABEL} →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── WHERE TO START ────────────────────────────── -->
+  <section class="section-pad">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">Where to Start</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Two ways in.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+        <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+          <span class="st-tag mx-auto">Training for Organizations</span>
+          <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">Stewarding the Shift</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            Readiness training for your board, leaders, staff and volunteers, delivered as a keynote, a team training or a board briefing.
+          </p>
+          <a href="/speaking-training/" class="btn-outline-teal self-center">See the Training</a>
+        </div>
+        <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+          <span class="st-tag mx-auto">Coaching for One-Person Organizations</span>
+          <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">Leader Readiness Circle</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            No team to train yet? Start with you. An 8-week small-group training and coaching circle for solo leaders who want to grow their own confidence with AI first. The first circle starts February 2027.
+          </p>
+          <a href="/readiness-circle/" class="btn-outline-teal self-center">See the Readiness Circle</a>
+        </div>
       </div>
     </div>
   </section>
@@ -388,10 +446,9 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
             organization from readiness, to governance, to sustainability.
           </p>
           <div class="flex flex-wrap justify-center gap-4">
-            <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">Book a Call →</a>
+            <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">{DISCOVERY_LABEL} →</a>
             <a href="/speaking-training/" class="btn-outline-teal">Speaking &amp; Training</a>
           </div>
-          <p class="booking-note">{BOOKING_NOTE}</p>
         </div>
 
         <div class="space-y-3 animate-on-scroll" style="animation-delay:0.2s">
@@ -445,22 +502,6 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
   </section>
 
 
-  <!-- ─── LEADER READINESS CIRCLE CALLOUT ────────────── -->
-  <!-- The founding-rate line switches automatically on January 1, 2027 (components/RateSwitch.astro). -->
-  <section class="py-16 bg-[#0c1525] border-y border-border">
-    <div class="container-mid text-center animate-on-scroll">
-      <span class="st-tag mb-4 inline-flex">Leader Readiness Circle</span>
-      <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">No team to train yet? Start with you.</h2>
-      <p class="text-muted text-base md:text-lg leading-relaxed mb-3 max-w-2xl mx-auto">
-        An 8-week small-group training and coaching circle for solo leaders of small nonprofits, small ministries and mission-driven businesses who need to grow their own confidence with AI first.
-      </p>
-      <p data-rate="founding" hidden={!readinessFounding} class="text-teal-DEFAULT font-semibold mb-8 mx-auto">First circle starts February 2027. Founding rate for leaders who enroll by December 31, 2026.</p>
-      <p data-rate="full" hidden={readinessFounding} class="text-teal-DEFAULT font-semibold mb-8 mx-auto">First circle starts February 2027.</p>
-      <a href="/readiness-circle/" class="btn-teal text-base !py-3.5 !px-8">See the Readiness Circle</a>
-    </div>
-  </section>
-
-
   <!-- ─── MEET NIKKI ────────────────────────────────── -->
   <section class="section-pad relative overflow-hidden">
     <div class="absolute inset-0" style="background: radial-gradient(ellipse 60% 60% at 20% 50%, rgba(13,158,138,0.05) 0%, transparent 65%);"></div>
@@ -483,21 +524,20 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
           </h2>
           <p class="text-muted leading-relaxed mb-4 mx-auto">
             Nikki Cates is the founder of Strategic Transformations Readiness Group and the creator of the UNMASK
-            diagnostic architecture. Her work helps organizations name the structural conditions
-            producing burnout, attrition, leadership overload, and adoption friction.
+            diagnostic architecture. She leads STRG's training, Digital Readiness projects and frameworks,
+            and she is the person you work with from the first conversation on.
           </p>
           <p class="text-muted leading-relaxed mb-8 mx-auto">
-            She brings a rare blend of operational practice, womanist scholarship, veteran leadership,
-            published frameworks, and executive advisory experience to organizations navigating the
-            AI implementation era.
+            She brings years of operational practice, veteran leadership, published frameworks, and
+            executive advisory experience to organizations getting ready for AI.
           </p>
 
           <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
               'Army Veteran',
-              'Womanist Scholar',
               'Published Author',
-              'AI-Era Strategist',
+              'Keynote Speaker',
+              'Ethical AI Strategist',
             ].map((credential) => (
               <div class="card teal-hover py-3 px-4">
                 <p class="font-heading text-light font-semibold text-xs">{credential}</p>
@@ -510,28 +550,7 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
   </section>
 
 
-  <!-- ─── URI CALLOUT ───────────────────────────────── -->
-  <section class="section-pad bg-[#0c1525] relative overflow-hidden">
-    <div class="absolute inset-0" style="background: radial-gradient(ellipse 60% 70% at 20% 50%, rgba(49,36,90,0.14) 0%, transparent 60%), radial-gradient(ellipse 40% 50% at 80% 30%, rgba(217,119,6,0.06) 0%, transparent 55%);"></div>
-    <div class="container-mid relative z-10 animate-on-scroll">
-      <div class="border border-plum-DEFAULT/30 rounded-lg p-10 md:p-14 bg-[#1a0a2e]/40 text-center">
-        <div class="flex items-start justify-center gap-5 mb-6">
-          <img src="/logos/uri-logo.png" alt="URI" width="180" height="41" class="h-18 w-auto" loading="lazy" />
-        </div>
-        <h2 class="font-heading text-3xl md:text-4xl text-light mb-4">
-          Liberation is the<br/>
-          <span style="color:#d97706">theological work</span> of leadership.
-        </h2>
-        <p class="text-muted leading-relaxed mb-8 max-w-xl mx-auto">
-          Unbothered Resistance International is the justice-centered formation and research wing
-          beneath everything Nikki builds. Rooted in womanist theology, structural analysis, and
-          a commitment to restoring right relationships, in organizations, communities, and Spirit.
-        </p>
-        <a href="/uri/" class="btn-gold">Explore URI Formation →</a>
-      </div>
-    </div>
-  </section>
-
+  <!-- URI callout removed Dec 5, 2026 (kept off client-facing pages); restore from git history if needed. -->
 
   <!-- SRI callout removed for now; restore from git history (commit 866cd7d) when needed. -->
 
@@ -545,22 +564,21 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
     <div class="absolute inset-0" style="background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(13,158,138,0.07) 0%, transparent 65%);"></div>
     <div class="container-narrow relative z-10 text-center animate-on-scroll">
       <h2 class="font-heading text-3xl md:text-5xl text-light mb-5 leading-tight">
-        Before the next AI decision,<br/>
-        <span class="text-teal-DEFAULT">diagnose the structure.</span>
+        Start with a<br/>
+        <span class="text-teal-DEFAULT">Discovery and Scoping Session.</span>
       </h2>
       <p class="text-muted text-lg leading-relaxed mb-10 max-w-xl mx-auto">
-        Every engagement begins with a discovery call so we can understand the pressure,
-        the people, and the outcome your mission needs.
+        We'll talk through where your organization is, what you want to build, and which way
+        of working fits. You'll leave the call knowing your next step.
       </p>
       <div class="flex flex-wrap justify-center gap-4">
-        <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">
-          Book a Call &rarr;
+        <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">
+          {DISCOVERY_LABEL} &rarr;
         </a>
         <a href="#starter-sheet" class="btn-outline-teal text-base !py-4 !px-8">
           Get the free starter sheet
         </a>
       </div>
-      <p class="booking-note">{BOOKING_NOTE}</p>
     </div>
   </section>
 
@@ -569,12 +587,11 @@ const readinessFounding = Date.now() < Date.parse(READINESS_CIRCLE_FULL_RATE_STA
   <section class="py-8 bg-surface border-y border-border">
     <div class="container-wide">
       <div class="flex flex-wrap justify-center gap-8 md:gap-14 items-center">
-        {['Army Veteran','UNMASK Framework Creator','Womanist Theologian','Structural Burnout Specialist','AI-Era Organizational Strategist','Published Author','Liberation Ethicist'].map((item) => (
+        {['Army Veteran','UNMASK Framework Creator','Ethical AI Strategist','Published Author','Keynote Speaker'].map((item) => (
           <span class="font-body text-xs font-bold uppercase tracking-widest text-muted">{item}</span>
         ))}
       </div>
     </div>
   </section>
 
-  <RateSwitch />
 </Layout>

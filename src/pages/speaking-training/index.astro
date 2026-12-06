@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { CALENDAR_URL as calendarUrl, BOOKING_SERVICES, BOOKING_NOTE } from '../../config/site';
+import { DISCOVERY_URL as calendarUrl, DISCOVERY_LABEL, BOOKING_SERVICES } from '../../config/site';
 
 const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquiry')!.href;
 ---
@@ -34,19 +34,19 @@ const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquir
         </p>
 
         <p class="font-body text-base text-muted leading-relaxed mb-10 max-w-2xl mx-auto animate-on-scroll" style="animation-delay:0.15s">
-          Every engagement starts with a discovery call. Tell us the room, the audience, and the moment
-          your organization is in, and we shape the talk or training around it.
+          Every engagement starts with a Discovery and Scoping Session. Tell us the room, the audience, and the moment
+          your organization is in, and we shape the talk or training around it. Many organizations follow the
+          training with a <a href="/services/" class="text-teal-DEFAULT underline">Digital Readiness project</a>.
         </p>
 
         <div class="flex flex-wrap justify-center gap-4 animate-on-scroll" style="animation-delay:0.2s">
           <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7">
-            Book a Call
+            {DISCOVERY_LABEL}
           </a>
           <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5">
             Speaking Inquiry
           </a>
         </div>
-        <p class="booking-note">{BOOKING_NOTE}</p>
       </div>
     </div>
   </section>
@@ -73,9 +73,8 @@ const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquir
             </p>
             <div class="flex flex-wrap justify-center gap-3">
               <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm">Speaking Inquiry</a>
-              <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-outline-teal !text-sm">Book a Call</a>
+              <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-outline-teal !text-sm">Book a Session</a>
             </div>
-            <p class="booking-note">{BOOKING_NOTE}</p>
           </div>
         </div>
       </div>
@@ -105,7 +104,7 @@ const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquir
           },
           {
             label: 'Team Training',
-            desc: 'Half or full day with your leaders, staff, contractors, and volunteers.',
+            desc: 'Half or full day with your leaders, staff and volunteers.',
           },
           {
             label: 'Board Briefing',
@@ -134,17 +133,16 @@ const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquir
         <span class="text-teal-DEFAULT">We will shape the rest.</span>
       </h2>
       <p class="text-muted text-lg leading-relaxed mb-10 max-w-xl mx-auto">
-        No proposal required to start. A short discovery call is enough to know if this is a fit.
+        No proposal required to start. One Discovery and Scoping Session is enough to know if this is a fit.
       </p>
       <div class="flex flex-wrap justify-center gap-4">
         <a href={calendarUrl} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">
-          Book a Call →
+          {DISCOVERY_LABEL} →
         </a>
         <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-4 !px-8">
           Speaking Inquiry
         </a>
       </div>
-      <p class="booking-note">{BOOKING_NOTE}</p>
     </div>
   </section>
 

@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import { AI_STARTER_LAB_TOOL, BOOKING_SERVICES } from '../../config/site';
 
 // Kit redirects here after someone signs up on /ai-starter-lab/. Kept out of search and the sitemap.
-const discoveryCall = BOOKING_SERVICES.find((s) => s.name === 'Discovery Call')!.href;
+const discoveryCall = BOOKING_SERVICES.find((s) => s.name === 'Discovery and Scoping Session')!.href;
 ---
 
 <Layout
@@ -33,7 +33,7 @@ const discoveryCall = BOOKING_SERVICES.find((s) => s.name === 'Discovery Call')!
           When you're ready to talk about what AI readiness could look like across your whole team, we'd be glad to hear about your mission.
         </p>
         <a href={discoveryCall} target="_blank" rel="noopener noreferrer" class="btn-outline-teal justify-center w-full sm:w-auto">
-          Book a free discovery call<span class="sr-only"> (opens in a new tab)</span>
+          Book a free Discovery and Scoping Session<span class="sr-only"> (opens in a new tab)</span>
         </a>
       </div>
     </div>

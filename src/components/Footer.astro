@@ -4,14 +4,14 @@ interface Props {
   tagline?: string;
 }
 const { section = 'home', tagline } = Astro.props;
-import { CALENDAR_URL, CONTACT_EMAIL, CONTACT_PAGE } from '../config/site';
+import { DISCOVERY_URL, CONTACT_EMAIL, CONTACT_PAGE, TAGLINE } from '../config/site';
 
 const isURI = section === 'uri';
 ---
 
 <footer class="border-t border-border mt-24 bg-[#0c1525]">
   <div class="container-wide py-16 text-center">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 justify-items-center">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 justify-items-center">
 
       <!-- Brand column -->
       <div class="md:col-span-1">
@@ -19,7 +19,7 @@ const isURI = section === 'uri';
           Nikki <span class={isURI ? '' : 'text-teal-DEFAULT'} style={isURI ? 'color:#d97706' : undefined}>Cates</span>
         </p>
         <p class="text-muted text-sm leading-relaxed mb-4">
-          Structural Recalibration Strategist · Author · Speaker · Army Veteran
+          Founder, Strategic Transformations Readiness Group · Author · Speaker · Army Veteran
         </p>
         <p class="text-muted text-xs">
           <a
@@ -49,9 +49,9 @@ const isURI = section === 'uri';
         )}
         <ul class="space-y-2 text-sm">
           {[
+            { href: '/services/', label: 'Services', external: false },
             { href: '/speaking-training/', label: 'Speaking & Training', external: false },
-            { href: '/structural-burnout/services', label: 'Services', external: false },
-            { href: '/structural-burnout/pitch', label: 'Investor Hub', external: false },
+            { href: '/readiness-circle/', label: 'Leader Readiness Circle', external: false },
             { href: '/books/', label: 'UNMASK Blueprint Series', external: false },
           ].map((l) => (
             <li>
@@ -59,29 +59,6 @@ const isURI = section === 'uri';
                 href={l.href}
                 target={l.external ? '_blank' : undefined}
                 rel={l.external ? 'noopener noreferrer' : undefined}
-                class="text-muted hover:text-light transition-colors"
-              >
-                {l.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <!-- URI Formation -->
-      <div>
-        <p class="font-body text-xs font-700 uppercase tracking-widest text-muted mb-4">
-          URI Formation
-        </p>
-        <ul class="space-y-2 text-sm">
-          {[
-            { href: '/uri/', label: 'Formation Overview' },
-            { href: '/uri/#offerings', label: 'Formation Tiers' },
-            { href: '/uri/#vetting', label: 'Speaking Request' },
-          ].map((l) => (
-            <li>
-              <a
-                href={l.href}
                 class="text-muted hover:text-light transition-colors"
               >
                 {l.label}
@@ -100,7 +77,7 @@ const isURI = section === 'uri';
           {[
             { href: '/structural-burnout/nexus', label: 'Nexus Card', external: false },
             { href: CONTACT_PAGE, label: 'Contact Me', external: false },
-            { href: CALENDAR_URL, label: 'Book a Call', external: true },
+            { href: DISCOVERY_URL, label: 'Book a Session', external: true },
           ].map((l) => (
             <li>
               <a
@@ -162,7 +139,7 @@ const isURI = section === 'uri';
         © 2026 Strategic Transformations Readiness Group. All rights reserved.
       </p>
       <p class="text-muted text-xs italic">
-        Burnout is a design flaw. We named the design.
+        {TAGLINE}.
       </p>
     </div>
   </div>
