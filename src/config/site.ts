@@ -22,7 +22,8 @@ export const STARTER_SHEET_KIT_FORM_ID = '10264483';
 export const STARTER_SHEET_FORM_ACTION = `https://app.kit.com/forms/${STARTER_SHEET_KIT_FORM_ID}/subscriptions`;
 export const STARTER_SHEET_PAGE = '/starter-sheet/';
 
-// Leader Readiness Circle (/readiness-circle/; the old /coaching-circle/ URL redirects here). The founding rate ($800) runs through December 31, 2026.
+// Leader Readiness Circle (/readiness-circle/; the old /coaching-circle/ URL redirects here). The founding rate runs through December 31, 2026.
+// Dollar amounts are not shown on the site (prices not final, Dec 5, 2026); the amounts live in Kit only.
 // From READINESS_CIRCLE_FULL_RATE_STARTS (midnight January 1, 2027, Eastern time) the page and the
 // homepage section switch to the full-rate products automatically: at build time, and in the
 // visitor's browser (components/RateSwitch.astro), so no rebuild is needed on the day.
@@ -42,8 +43,8 @@ export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGr
 // Copy a new link from Bookings > Services > (service) > Copy link if a service is recreated.
 export const BOOKING_SERVICES = [
   {
-    name: 'Discovery Call',
-    desc: 'For organizations exploring readiness training, AI governance, or fractional support.',
+    name: 'Discovery and Scoping Session',
+    desc: 'For organizations and leaders exploring training, a Digital Readiness project, or AI governance.',
     href: `${CALENDAR_URL}s/LBqZask5FE-Bm1Z03hX-4A2`,
   },
   {
@@ -58,7 +59,7 @@ export const BOOKING_SERVICES = [
   },
   {
     name: 'General Conversation',
-    desc: 'For anything else, including partnerships and media.',
+    desc: 'For anything else, including media.',
     href: `${CALENDAR_URL}s/Qp36CvsTHU6jjLzR_V32LA2`,
   },
 ];
@@ -70,4 +71,11 @@ export const CONTACT_PAGE = '/contact/';
 export const CONTACT_EMAIL = 'hello@strategictransformations.net';
 
 // Shown in small text under "Book a Call" buttons.
-export const BOOKING_NOTE = 'Choose a discovery call, pilot interest call, speaking inquiry, or general conversation.';
+export const BOOKING_NOTE = 'Choose a Discovery and Scoping Session, pilot interest call, speaking inquiry, or general conversation.';
+
+// The main call to action on every page: the Discovery and Scoping Session.
+// The service is still named "Discovery Call" inside Microsoft Bookings; the link is unchanged.
+export const DISCOVERY_URL = `${CALENDAR_URL}s/LBqZask5FE-Bm1Z03hX-4A2`;
+export const DISCOVERY_LABEL = 'Book a Discovery and Scoping Session';
+
+export const TAGLINE = 'Ethical AI readiness and governance for mission-driven organizations';

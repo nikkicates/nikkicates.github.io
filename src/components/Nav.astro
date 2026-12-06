@@ -3,14 +3,14 @@ interface Props {
   section?: 'home' | 'st' | 'uri';
   accentColor?: 'teal' | 'gold';
 }
-import { CALENDAR_URL, CONTACT_PAGE } from '../config/site';
+import { DISCOVERY_URL, CONTACT_PAGE } from '../config/site';
 
 const { section = 'home', accentColor = 'teal' } = Astro.props;
 
 const connectLinks = [
   { href: CONTACT_PAGE, label: 'Contact Me' },
   { href: '/structural-burnout/nexus', label: 'Nexus Card' },
-  { href: CALENDAR_URL, label: 'Book a Call', external: true },
+  { href: DISCOVERY_URL, label: 'Book a Session', external: true },
 ];
 ---
 
@@ -28,14 +28,15 @@ const connectLinks = [
 
       <!-- Desktop nav -->
       <!-- Investor Hub was removed from the menu; the page stays live at /structural-burnout/pitch.
-           "Free Starter Sheet" replaced the time-bound "Free Webinar" links after November 21, 2026. -->
+           "Free Starter Sheet" replaced the time-bound "Free Webinar" links after November 21, 2026.
+           URI was taken out of the STRG menu on Dec 5, 2026; the page stays live at /uri/. -->
       <nav class="hidden lg:flex items-center gap-1" aria-label="Primary navigation">
         <a href="/" class="nav-btn">Home</a>
+        <a href="/services/" class="nav-btn">Services</a>
         <a href="/speaking-training/" class="nav-btn">Speaking &amp; Training</a>
-        <a href="/books/" class="nav-btn">Books</a>
         <a href="/readiness-circle/" class="nav-btn">Readiness Circle</a>
+        <a href="/books/" class="nav-btn">Books</a>
         <a href="/starter-sheet/" class="nav-btn">Free Starter Sheet</a>
-        <a href="/uri/" class="nav-btn">Unbothered Resistance Intl</a>
 
         <div class="nav-dropdown-wrap">
           <button class="nav-btn nav-dropdown-trigger" aria-expanded="false" data-dropdown="connect">
@@ -55,8 +56,8 @@ const connectLinks = [
           </div>
         </div>
 
-        <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="nav-cta">
-          Book a Call
+        <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="nav-cta">
+          Book a Session
         </a>
       </nav>
 
@@ -72,11 +73,11 @@ const connectLinks = [
   <!-- Mobile menu -->
   <div id="mobile-menu" class="lg:hidden hidden flex-col pb-5 px-6 bg-[#0f172a] border-t border-slate-700">
     <a href="/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Home</a>
+    <a href="/services/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Services</a>
     <a href="/speaking-training/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Speaking &amp; Training</a>
-    <a href="/books/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Books</a>
     <a href="/readiness-circle/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Readiness Circle</a>
+    <a href="/books/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Books</a>
     <a href="/starter-sheet/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Free Starter Sheet</a>
-    <a href="/uri/" class="text-sm text-slate-300 py-2.5 border-b border-slate-700/50 hover:text-white transition-colors block">Unbothered Resistance Intl</a>
 
     <p class="text-slate-400 text-xs font-bold uppercase tracking-widest pt-4 pb-2">Connect</p>
     {connectLinks.map(l => (
@@ -86,7 +87,7 @@ const connectLinks = [
       </a>
     ))}
 
-    <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="nav-cta mt-4 justify-center block text-center">Book a Call</a>
+    <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="nav-cta mt-4 justify-center block text-center">Book a Discovery and Scoping Session</a>
   </div>
 </header>
 

@@ -34,6 +34,7 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
     <div class="container-mid text-center">
       <span data-rate="founding" hidden={!showFounding} class="st-tag mb-4 inline-flex">Founding rate through December 31, 2026</span>
       <span data-rate="full" hidden={showFounding} class="st-tag mb-4 inline-flex">First circle starts February 2027</span>
+      <p class="font-body text-xs font-bold uppercase tracking-widest text-muted mb-3">Coaching for one-person organizations</p>
       <h1 class="font-heading text-3xl md:text-5xl text-light mb-5 leading-tight">
         Leader Readiness Circle
       </h1>
@@ -55,11 +56,11 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
         </div>
         <div data-rate="founding" hidden={!showFounding} class="card text-center !py-4 !px-3">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Founding rate</p>
-          <p class="text-light text-sm leading-snug">$800 through December 31, 2026</p>
+          <p class="text-light text-sm leading-snug">For leaders who enroll by December 31, 2026</p>
         </div>
         <div data-rate="full" hidden={showFounding} class="card text-center !py-4 !px-3">
-          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Investment</p>
-          <p class="text-light text-sm leading-snug">$1,000</p>
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Who it's for</p>
+          <p class="text-light text-sm leading-snug">One-person organizations</p>
         </div>
       </div>
     </div>
@@ -107,15 +108,13 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
           The first circle starts February 2027. Leaders who enroll by December 31, 2026 receive the founding rate.
         </p>
         <div class="card !p-6 md:!p-8 mb-8">
-          <p class="text-muted text-base mb-1">Regular price <span class="line-through">$1,000</span></p>
-          <p class="font-heading text-5xl text-light font-bold mb-1">$800</p>
-          <p class="text-teal font-semibold mb-6">Founding rate, 20% off, for leaders who enroll by December 31, 2026</p>
+          <p class="text-teal font-semibold mb-6">Founding rate for leaders who enroll by December 31, 2026</p>
           <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
             <a href={READINESS_CIRCLE_FOUNDING_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-              Pay in full $800<span class="sr-only"> (opens in a new tab)</span>
+              Enroll and pay in full<span class="sr-only"> (opens in a new tab)</span>
             </a>
             <a href={READINESS_CIRCLE_FOUNDING_PLAN_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-              2 monthly payments of $400<span class="sr-only"> (opens in a new tab)</span>
+              Enroll with 2 monthly payments<span class="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
           <p class="text-sm">
@@ -132,13 +131,12 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
           The first circle starts February 2027.
         </p>
         <div class="card !p-6 md:!p-8 mb-8">
-          <p class="font-heading text-5xl text-light font-bold mb-6">$1,000</p>
           <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
             <a href={READINESS_CIRCLE_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-              Pay in full $1,000<span class="sr-only"> (opens in a new tab)</span>
+              Enroll and pay in full<span class="sr-only"> (opens in a new tab)</span>
             </a>
             <a href={READINESS_CIRCLE_PLAN_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
-              2 monthly payments of $500<span class="sr-only"> (opens in a new tab)</span>
+              Enroll with 2 monthly payments<span class="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
           <p class="text-sm">

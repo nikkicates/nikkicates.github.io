@@ -1,0 +1,207 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { DISCOVERY_URL, DISCOVERY_LABEL } from '../../config/site';
+// Replaces /structural-burnout/services (Dec 5, 2026). The old URL redirects here (astro.config.mjs).
+// Rules for this page: no prices, no unapproved statistics, no partner or vendor names.
+---
+
+<Layout
+  title="Services | Strategic Transformations Readiness Group"
+  description="Readiness training, Digital Readiness projects with ethical AI governance built in, and the UNMASK frameworks. Two ways to work with STRG on a project: Project and Handoff, or Project and Managed Operations."
+  section="st"
+  accentColor="teal"
+>
+
+  <!-- ─── HERO ─────────────────────────────────────── -->
+  <section class="relative min-h-[60vh] flex items-center overflow-hidden">
+    <div class="absolute inset-0 bg-[#0f172a]"></div>
+    <div class="absolute inset-0" style="background: radial-gradient(ellipse 80% 70% at 65% 45%, rgba(13,158,138,0.08) 0%, transparent 65%), radial-gradient(ellipse 50% 60% at 5% 85%, rgba(6,70,128,0.1) 0%, transparent 55%);"></div>
+    <div class="absolute left-0 top-0 bottom-0 w-[3px]" style="background: linear-gradient(to bottom, transparent 5%, #0D9E8A 25%, #0D9E8A 75%, transparent 95%);"></div>
+
+    <div class="container-wide relative z-10 py-20 md:py-24">
+      <div class="max-w-3xl text-center mx-auto">
+        <div class="st-tag mb-6 mx-auto animate-on-scroll">
+          <svg width="6" height="6" viewBox="0 0 6 6" fill="currentColor"><circle cx="3" cy="3" r="3"/></svg>
+          Services
+        </div>
+        <h1 class="font-heading font-bold text-light leading-[1.1] mb-6 animate-on-scroll" style="font-size: clamp(2.2rem, 5vw, 3.6rem);">
+          Ethical AI readiness and governance, built into the work.
+        </h1>
+        <p class="font-body text-base text-muted leading-relaxed mb-10 max-w-2xl mx-auto animate-on-scroll" style="animation-delay:0.1s">
+          Training for your people, Digital Readiness projects for your organization, and the frameworks behind both.
+          STRG is your single point of contact for all of it.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 animate-on-scroll" style="animation-delay:0.2s">
+          <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7">{DISCOVERY_LABEL}</a>
+          <a href="#tiers" class="btn-outline-teal text-base !py-3.5">How Projects Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── METHODS AND TRAINING ─────────────────────── -->
+  <section class="section-pad bg-[#0c1525]">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">01 · Methods and Training</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Get your people ready.</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {[
+          {
+            label: 'Stewarding the Shift',
+            tag: 'Training for organizations',
+            desc: 'Readiness training for your board, leaders, staff and volunteers, built on the UNMASK Leadership Architecture.',
+            href: '/speaking-training/',
+            cta: 'See the Training',
+          },
+          {
+            label: 'Leader Readiness Circle',
+            tag: 'Coaching for one-person organizations',
+            desc: 'An 8-week small-group training and coaching circle for solo leaders who want to grow their own confidence with AI first.',
+            href: '/readiness-circle/',
+            cta: 'See the Circle',
+          },
+          {
+            label: 'Keynotes and Briefings',
+            tag: 'For gatherings and boards',
+            desc: 'Stewarding the Shift as a keynote for your conference or all-hands, or as a briefing for your board and executive team.',
+            href: '/speaking-training/',
+            cta: 'Speaking & Training',
+          },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+            <span class="st-tag mx-auto">{item.tag}</span>
+            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
+            <a href={item.href} class="text-teal-DEFAULT text-sm font-semibold hover:text-light transition-colors">{item.cta} →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── DIGITAL READINESS PROJECTS ───────────────── -->
+  <section class="section-pad">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">02 · Digital Readiness Projects</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">From strategy to handoff.</h2>
+        <p class="text-muted text-sm mt-3 max-w-xl mx-auto">
+          Digital presence and AI readiness projects for mission-driven organizations and the professionals who lead them.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        {[
+          { num: '1', label: 'Strategy', desc: 'We start with your mission, your people and what you want technology to do for them.' },
+          { num: '2', label: 'Plan', desc: 'We agree on scope, timeline and how AI will and will not be used.' },
+          { num: '3', label: 'Build', desc: 'We build your digital presence and AI tools, with your team in the loop.' },
+          { num: '4', label: 'Handoff', desc: 'Your team learns to run it, or STRG keeps running it for you.' },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+            <span class="font-heading text-3xl text-teal-DEFAULT/30 font-bold leading-none">{item.num}</span>
+            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            <p class="text-muted text-sm leading-relaxed">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── ETHICAL AI GOVERNANCE ────────────────────── -->
+  <section class="section-pad bg-[#0c1525]">
+    <div class="container-mid text-center animate-on-scroll">
+      <span class="st-tag mb-4 inline-flex">Ethical AI Governance</span>
+      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">Built into every project.</h2>
+      <p class="text-muted leading-relaxed mb-8 max-w-2xl mx-auto">
+        Every project includes the policies that keep AI use honest and safe. Organizations can also ask for this work on its own.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+        {[
+          { label: 'AI Guardrails and Disclosure Policy', desc: 'Clear rules for how AI is used, and how you tell the people you serve.' },
+          { label: 'AI Use Policy', desc: 'A written policy your staff and volunteers can follow, with a human in the loop at every level.' },
+          { label: 'Decision Rights', desc: 'Who decides, who approves and who answers for AI decisions in your organization.' },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-2">
+            <h3 class="font-heading text-lg font-bold text-teal-DEFAULT">{item.label}</h3>
+            <p class="text-muted text-sm leading-relaxed">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── PROJECT TIERS ─────────────────────────────── -->
+  <section id="tiers" class="section-pad scroll-mt-28">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">How Projects Work</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Two ways to work with us on a project.</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+        {[
+          {
+            tier: 'Tier 1',
+            label: 'Project and Handoff',
+            desc: 'We build it. Then we train your team to run it.',
+            after: 'After launch, your team owns the day-to-day work, with the training and written guides to keep it going.',
+          },
+          {
+            tier: 'Tier 2',
+            label: 'Project and Managed Operations',
+            desc: 'We build it. Then STRG manages the ongoing operations for you.',
+            after: 'After launch, STRG keeps it running, so your team can stay focused on the mission.',
+          },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+            <span class="st-tag mx-auto">{item.tier}</span>
+            <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            <p class="text-light text-base leading-relaxed">{item.desc}</p>
+            <p class="text-muted text-sm leading-relaxed">{item.after}</p>
+          </div>
+        ))}
+      </div>
+      <p class="text-muted text-sm text-center mt-8 max-w-lg mx-auto animate-on-scroll">
+        Either way, STRG is your single point of contact from the first conversation on.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ─── IP AND FRAMEWORKS ─────────────────────────── -->
+  <section class="section-pad bg-[#0c1525]">
+    <div class="container-mid text-center animate-on-scroll">
+      <span class="st-tag mb-4 inline-flex">03 · IP and Frameworks</span>
+      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">The frameworks behind the work.</h2>
+      <p class="text-muted leading-relaxed mb-3 max-w-2xl mx-auto">
+        The UNMASK Blueprint books and the UNMASK Leadership Architecture shape every training and project we deliver.
+      </p>
+      <p class="text-muted leading-relaxed mb-8 max-w-2xl mx-auto">
+        Licensing for organizations is planned for the future.
+      </p>
+      <a href="/books/" class="btn-outline-teal">See the Books</a>
+    </div>
+  </section>
+
+
+  <!-- ─── FINAL CTA ─────────────────────────────────── -->
+  <section class="py-20 relative overflow-hidden">
+    <div class="absolute inset-0" style="background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(13,158,138,0.07) 0%, transparent 65%);"></div>
+    <div class="container-narrow relative z-10 text-center animate-on-scroll">
+      <h2 class="font-heading text-3xl md:text-5xl text-light mb-5 leading-tight">
+        Start with a<br/>
+        <span class="text-teal-DEFAULT">Discovery and Scoping Session.</span>
+      </h2>
+      <p class="text-muted text-lg leading-relaxed mb-10 max-w-xl mx-auto">
+        We'll talk through where your organization is, what you want to build, and which way of working fits.
+        You'll leave the call knowing your next step.
+      </p>
+      <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">{DISCOVERY_LABEL} &rarr;</a>
+    </div>
+  </section>
+
+</Layout>

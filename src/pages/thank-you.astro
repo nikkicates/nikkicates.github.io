@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { CALENDAR_URL, BOOKING_NOTE } from '../config/site';
+import { DISCOVERY_URL, BOOKING_NOTE } from '../config/site';
 ---
 
 <!-- Not linked from the site while bookings replace the contact form; point a future form here on success.
@@ -20,8 +20,8 @@ import { CALENDAR_URL, BOOKING_NOTE } from '../config/site';
       <p class="text-muted text-lg leading-relaxed mb-8 max-w-xl mx-auto">
         We'll respond within two business days. Ready to talk sooner?
       </p>
-      <a href={CALENDAR_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-8">
-        Book a Call<span class="sr-only"> (opens in a new tab)</span>
+      <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-8">
+        Book a Discovery and Scoping Session<span class="sr-only"> (opens in a new tab)</span>
       </a>
       <p class="booking-note">{BOOKING_NOTE}</p>
       <p class="mt-8">
