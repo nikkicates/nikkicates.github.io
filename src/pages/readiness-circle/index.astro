@@ -11,8 +11,8 @@ import {
 } from '../../config/site';
 
 // Leader Readiness Circle preview page. Copy is a draft for Nikki's review.
-// Founding-rate content (data-rate="founding") shows through December 31, 2026. Full-rate content
-// (data-rate="full") shows from January 1, 2027, Eastern time. See components/RateSwitch.astro.
+// Founding-rate content (data-rate="founding") shows through January 31, 2027. Full-rate content
+// (data-rate="full") shows from February 1, 2027, 12:00 AM Eastern time. See components/RateSwitch.astro.
 // Facts only: no outcomes, testimonials or statistics on this page.
 
 const fullRate = Date.now() >= Date.parse(READINESS_CIRCLE_FULL_RATE_STARTS);
@@ -23,7 +23,7 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
 
 <Layout
   title="Leader Readiness Circle"
-  description="An 8-week small-group training and coaching circle for solo leaders of small nonprofits, small ministries and mission-driven businesses, built on Nikki Cates's UNMASK framework. First circle starts February 2027."
+  description="An 8-week small-group training and coaching circle (8 weekly 75-minute calls on Zoom, up to 7 leaders) for solo leaders of small nonprofits, small ministries and mission-driven businesses, built on Nikki Cates's UNMASK framework. First circle starts February 2027."
   section="st"
   accentColor="teal"
   footerTagline="Ethical AI readiness and governance for mission-driven organizations"
@@ -32,7 +32,7 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
   <!-- HERO -->
   <section class="section-pad" style="background: radial-gradient(ellipse at 20% 20%, #0d2a45 0%, #06111f 60%);">
     <div class="container-mid text-center">
-      <span data-rate="founding" hidden={!showFounding} class="st-tag mb-4 inline-flex">Founding rate through December 31, 2026</span>
+      <span data-rate="founding" hidden={!showFounding} class="st-tag mb-4 inline-flex">Founding rate through January 31, 2027</span>
       <span data-rate="full" hidden={showFounding} class="st-tag mb-4 inline-flex">First circle starts February 2027</span>
       <p class="font-body text-xs font-bold uppercase tracking-widest text-muted mb-3">Coaching for one-person organizations</p>
       <h1 class="font-heading text-3xl md:text-5xl text-light mb-5 leading-tight">
@@ -48,19 +48,19 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto">
         <div class="card text-center !py-4 !px-3">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Format</p>
-          <p class="text-light text-sm leading-snug">8-week small-group training and coaching circle</p>
+          <p class="text-light text-sm leading-snug">8 weeks: 8 weekly 75-minute calls on Zoom, up to 7 leaders per circle</p>
         </div>
         <div class="card text-center !py-4 !px-3">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">First circle</p>
-          <p class="text-light text-sm leading-snug">Starts February 2027</p>
+          <p class="text-light text-sm leading-snug">Begins February 2027</p>
         </div>
         <div data-rate="founding" hidden={!showFounding} class="card text-center !py-4 !px-3">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Founding rate</p>
-          <p class="text-light text-sm leading-snug">For leaders who enroll by December 31, 2026</p>
+          <p class="text-light text-sm leading-snug">$800 through January 31, 2027, or 2 payments of $400 (full price $1,000)</p>
         </div>
         <div data-rate="full" hidden={showFounding} class="card text-center !py-4 !px-3">
-          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Who it's for</p>
-          <p class="text-light text-sm leading-snug">One-person organizations</p>
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Price</p>
+          <p class="text-light text-sm leading-snug">$1,000</p>
         </div>
       </div>
     </div>
@@ -74,7 +74,7 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
           <span class="st-tag mb-4 inline-flex">What it is</span>
           <h2 class="font-heading text-3xl md:text-4xl text-light mb-5 leading-snug">Eight weeks, built on UNMASK</h2>
           <p class="text-muted text-base md:text-lg leading-relaxed mb-5">
-            The Leader Readiness Circle is an 8-week small-group training and coaching circle. I built it on my individual UNMASK framework, so the work starts with you as a leader before it reaches anyone else.
+            The Leader Readiness Circle is an 8-week small-group training and coaching circle: 8 weekly 75-minute calls on Zoom, with up to 7 leaders per circle. I built it on my individual UNMASK framework, so the work starts with you as a leader before it reaches anyone else.
           </p>
           <p class="text-muted text-base leading-relaxed">
             It's for solo leaders who have no team to bring into a training yet and need to grow their own confidence with AI first.
@@ -100,15 +100,15 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
   <section id="enroll" class="section-pad scroll-mt-28 bg-[#0c1525] border-y border-border">
     <div class="container-narrow text-center">
 
-      <!-- Founding rate: through December 31, 2026 -->
+      <!-- Founding rate: through January 31, 2027 -->
       <div data-rate="founding" hidden={!showFounding}>
         <span class="st-tag mb-4 inline-flex">Founding rate</span>
         <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">Join the first circle</h2>
         <p class="text-muted text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto">
-          The first circle starts February 2027. Leaders who enroll by December 31, 2026 receive the founding rate.
+          The first circle begins February 2027. Leaders who enroll by January 31, 2027 receive the founding rate.
         </p>
         <div class="card !p-6 md:!p-8 mb-8">
-          <p class="text-teal font-semibold mb-6">Founding rate for leaders who enroll by December 31, 2026</p>
+          <p class="text-teal font-semibold mb-6">Founding rate: $800 through January 31, 2027, or 2 payments of $400. Full price is $1,000.</p>
           <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
             <a href={READINESS_CIRCLE_FOUNDING_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
               Enroll and pay in full<span class="sr-only"> (opens in a new tab)</span>
@@ -123,14 +123,15 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
         </div>
       </div>
 
-      <!-- Full rate: from January 1, 2027 -->
+      <!-- Full rate: from February 1, 2027 -->
       <div data-rate="full" hidden={showFounding}>
         <span class="st-tag mb-4 inline-flex">Enroll</span>
         <h2 class="font-heading text-3xl md:text-4xl text-light mb-4 leading-snug">Join the first circle</h2>
         <p class="text-muted text-base md:text-lg leading-relaxed mb-8 max-w-xl mx-auto">
-          The first circle starts February 2027.
+          The first circle begins February 2027.
         </p>
         <div class="card !p-6 md:!p-8 mb-8">
+          <p class="text-teal font-semibold mb-6">$1,000</p>
           <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4 mb-4">
             <a href={READINESS_CIRCLE_FULL_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7 w-full sm:w-auto justify-center">
               Enroll and pay in full<span class="sr-only"> (opens in a new tab)</span>
@@ -148,7 +149,7 @@ const unmask = ['Unlearn', 'Nurture', 'Master', 'Align', 'Shed', 'Know'];
       <div class="space-y-4 text-left max-w-xl mx-auto">
         <div class="card !py-4 !px-5">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">A small group</p>
-          <p class="text-light text-sm leading-relaxed">If fewer than three leaders have enrolled one week before the start date, I'll move the date or refund you.</p>
+          <p class="text-light text-sm leading-relaxed">Each circle has up to 7 leaders and needs at least 3 to begin. If fewer than 3 have enrolled one week before the start date, I'll move the date or give you a full refund.</p>
         </div>
         <div data-rate="founding" hidden={!showFounding} class="card !py-4 !px-5">
           <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">What founding members agree to</p>
