@@ -22,6 +22,8 @@ export default defineConfig({
     '/structural-burnout/briefing': '/contact/',
     '/recalibration-course': '/books/',
     '/management-assessment': '/',
+    // Dec 8, 2026: the Investor Hub is hidden (source parked at src/pages/structural-burnout/_pitch.astro).
+    '/structural-burnout/pitch': '/',
   },
   integrations: [
     tailwind(),

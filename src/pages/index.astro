@@ -7,7 +7,7 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
 <Layout
   title="Strategic Transformations Readiness Group | Ethical AI Readiness and Governance for Mission-Driven Organizations"
   fullTitle
-  description="Strategic Transformations Readiness Group: Ethical AI readiness and governance for mission-driven organizations. Readiness training, Digital Readiness projects, and the frameworks behind them for nonprofits, faith-based organizations, small businesses with a mission, and seasoned professionals."
+  description="Strategic Transformations Readiness Group: Ethical AI readiness and governance for mission-driven organizations. Training first, then consulting, structural review, governance and policy, and fractional support for nonprofits, churches and faith-based organizations, and purpose-led for-profit companies."
   section="st"
   accentColor="teal"
 >
@@ -43,7 +43,7 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
           </p>
 
           <p class="font-body text-base text-muted leading-relaxed mb-10 max-w-2xl mx-auto animate-on-scroll" style="animation-delay:0.2s">
-            We offer readiness training, Digital Readiness projects from strategy to handoff, and the frameworks behind the work. You have one point of contact from the first conversation on.
+            Every engagement starts with training. From there, we offer consulting, a structural review, governance and policy, and fractional support. You have one point of contact from the first conversation on.
           </p>
 
           <div class="flex flex-wrap justify-center gap-4 mb-3 animate-on-scroll" style="animation-delay:0.25s">
@@ -81,7 +81,7 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
                style="background: linear-gradient(135deg, #0a2540 0%, #0f172a 100%);">
             <img
               src="/images/nc-recalibrate.webp"
-              alt="Nikki Cates - CEO &amp; Founder, Strategic Transformations Readiness Group"
+              alt="Nikki Cates, CEO &amp; Founder, Strategic Transformations Readiness Group"
               class="w-full h-auto object-cover object-top"
               style="max-height: 420px; object-position: center top;"
               loading="eager"
@@ -189,7 +189,7 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
           'Your best people are tired, talented, and quietly calculating their exit.',
           'AI adoption is moving faster than your decision rights, workflows, and leadership capacity.',
           'Staff and volunteer leaders are absorbing pressure from every direction without the authority to redesign the load.',
-          'Change fatigue has made every new initiative feel like another demand instead of a path forward.',
+          'Change fatigue has made every new initiative feel like one more demand on tired people.',
           'Institutional knowledge is sitting with the same over-relied-upon people you cannot afford to lose.',
           'Teams are using AI tools unevenly, anxiously, or in ways that expose deeper role confusion.',
         ].map((pain, i) => (
@@ -262,13 +262,14 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
     <div class="container-wide">
       <div class="text-center mb-12 animate-on-scroll">
         <span class="st-tag mb-4 inline-flex">Who We Serve</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Built for leaders who carry a mission.</h2>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Built for organizations that carry a mission.</h2>
         <p class="text-muted text-sm mt-3 max-w-lg mx-auto">
-          We work with mission-driven leaders, their teams and their organizations.
+          We serve mission-driven organizations: nonprofits, churches and faith-based organizations, and purpose-led for-profit companies.
         </p>
+        <!-- STATISTIC PLACEHOLDER: a statistic about AI adoption across mission-driven organizations (including purpose-led companies) could support this line. Choose one from the approved statistics sheet. -->
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         {[
           {
             label: 'Nonprofits',
@@ -276,19 +277,14 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
             desc: 'Teams preparing staff, volunteers and boards for AI while protecting the trust of the people they serve.',
           },
           {
-            label: 'Faith-Based Organizations',
+            label: 'Churches and Faith-Based Organizations',
             badge: 'Values-Led',
             desc: 'Churches, ministries and faith-based institutions that want their AI decisions to reflect their values.',
           },
           {
-            label: 'Small Businesses with a Mission',
+            label: 'Purpose-Led For-Profit Companies',
             badge: 'Purpose-Led',
-            desc: 'Owners who want to use AI to serve people well, with clear rules for how it gets used.',
-          },
-          {
-            label: 'Seasoned Professionals',
-            badge: 'Vision-Led',
-            desc: 'You have a vision for using technology in your work, and you would rather skip the learning curve. We help you get there.',
+            desc: 'Companies built around a mission that want to use AI to serve people well, with clear rules for how it gets used.',
           },
         ].map((item) => (
           <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
@@ -302,121 +298,78 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
   </section>
 
 
-  <!-- ─── WHAT WE DO ────────────────────────────────── -->
+  <!-- ─── THE CLIENT PATH (Dec 8, 2026 business plan) ───
+       One sequence: training first, then consulting, structural review, governance and policy, fractional support.
+       No prices, rates, discounts or billing details. Every call-based offer links to the discovery booking. -->
   <section id="what-we-do" class="section-pad scroll-mt-28">
     <div class="container-wide">
       <div class="text-center mb-12 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">What We Do</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Three ways we help, under one roof.</h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        {[
-          {
-            num: '01',
-            label: 'Methods and Training',
-            desc: 'Stewarding the Shift readiness training for organizations, the Leader Readiness Circle for individual leaders, and keynotes and briefings.',
-            href: '/speaking-training/',
-            cta: 'Speaking & Training',
-          },
-          {
-            num: '02',
-            label: 'Digital Readiness Projects',
-            desc: 'Digital presence and AI readiness projects, from strategy to handoff. Every project includes ethical AI governance, such as AI guardrails and a disclosure policy your team can follow.',
-            href: '/services/',
-            cta: 'See Services',
-          },
-          {
-            num: '03',
-            label: 'IP and Frameworks',
-            desc: 'The UNMASK books and frameworks behind the work, so your leaders can keep learning after we finish.',
-            href: '/books/',
-            cta: 'See the Books',
-          },
-        ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-            <span class="font-heading text-3xl text-teal-DEFAULT/30 font-bold leading-none">{item.num}</span>
-            <h3 class="font-heading text-teal-DEFAULT text-xl font-bold">{item.label}</h3>
-            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
-            <a href={item.href} class="text-teal-DEFAULT text-sm font-semibold hover:text-light transition-colors">{item.cta} →</a>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ─── PROJECT TIERS ─────────────────────────────── -->
-  <section id="how-we-work" class="section-pad bg-[#0c1525] scroll-mt-28">
-    <div class="container-wide">
-      <div class="text-center mb-12 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">How Projects Work</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Two ways to work with us on a project.</h2>
-        <p class="text-muted text-sm mt-3 max-w-lg mx-auto">
-          Either way, STRG is your single point of contact from the first conversation on.
+        <span class="st-tag mb-4 inline-flex">How We Work With You</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">One path, starting with training.</h2>
+        <p class="text-muted text-sm mt-3 max-w-xl mx-auto">
+          Training gets your people ready. After training, we help you put that readiness to work.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
-        {[
-          {
-            tier: 'Tier 1',
-            label: 'Project and Handoff',
-            desc: 'We build it. Then we train your team to run it.',
-          },
-          {
-            tier: 'Tier 2',
-            label: 'Project and Managed Operations',
-            desc: 'We build it. Then STRG manages the ongoing operations for you.',
-          },
-        ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-            <span class="st-tag mx-auto">{item.tier}</span>
-            <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">{item.label}</h3>
-            <p class="text-light text-base leading-relaxed">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-
-      <div class="max-w-2xl mx-auto mt-8 p-5 rounded-md border border-teal-DEFAULT/30 bg-teal-DEFAULT/5 text-center animate-on-scroll">
-        <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-DEFAULT mb-2">Ethical AI governance in every project</p>
-        <p class="text-light text-sm leading-relaxed mx-auto">
-          Every project comes with AI guardrails and a disclosure policy, so your people know how AI is used and the people you serve can trust it.
-        </p>
-      </div>
-
-      <div class="text-center mt-10 animate-on-scroll">
-        <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">{DISCOVERY_LABEL} →</a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ─── WHERE TO START ────────────────────────────── -->
-  <section class="section-pad">
-    <div class="container-wide">
-      <div class="text-center mb-12 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">Where to Start</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Two ways in.</h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+      <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-DEFAULT text-center mx-auto mb-4 animate-on-scroll">Step 1 · Training</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto mb-12">
         <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-          <span class="st-tag mx-auto">Training for Organizations</span>
+          <span class="st-tag mx-auto">For Organizations</span>
           <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">Stewarding the Shift</h3>
           <p class="text-muted text-sm leading-relaxed flex-1">
             Readiness training for your board, leaders, staff and volunteers, delivered as a keynote, a team training or a board briefing.
           </p>
-          <a href="/speaking-training/" class="btn-outline-teal self-center">See the Training</a>
+          <div class="flex flex-wrap justify-center gap-3">
+            <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm">{DISCOVERY_LABEL}</a>
+            <a href="/speaking-training/" class="btn-outline-teal !text-sm">See the Training</a>
+          </div>
         </div>
         <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-          <span class="st-tag mx-auto">Coaching for One-Person Organizations</span>
+          <span class="st-tag mx-auto">For Solo Leaders</span>
           <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">Leader Readiness Circle</h3>
           <p class="text-muted text-sm leading-relaxed flex-1">
-            No team to train yet? Start with you. An 8-week small-group training and coaching circle for solo leaders who want to grow their own confidence with AI first. The first circle starts February 2027.
+            No team to train yet? Start with you. An 8-week small-group circle, with training and coaching, for solo leaders who want to grow their own confidence with AI first. The first circle starts February 2027.
           </p>
-          <a href="/readiness-circle/" class="btn-outline-teal self-center">See the Readiness Circle</a>
+          <a href="/readiness-circle/" class="btn-outline-teal self-center !text-sm">See the Leader Readiness Circle</a>
         </div>
+      </div>
+
+      <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-DEFAULT text-center mx-auto mb-4 animate-on-scroll">Step 2 · After Training</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        {[
+          {
+            label: 'Consulting',
+            desc: 'We help your leaders decide how AI fits your mission, your people and your work, and what to do first.',
+          },
+          {
+            label: 'Structural Review',
+            sub: 'The UNMASK diagnostic',
+            desc: 'We look at how work, decisions and authority move through your organization, find where strain sits and who carries it, and show you what AI is likely to speed up.',
+          },
+          {
+            label: 'Governance and Policy',
+            desc: 'We write your AI policies with you: an AI use policy, guardrails and a disclosure policy, and clear decision rights, with a human in the loop at every level.',
+          },
+          {
+            label: 'Fractional Support',
+            desc: 'Part-time, ongoing support from STRG while your team carries out the plan, for organizations that need steady help without a full-time hire.',
+          },
+        ].map((item) => (
+          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            {item.sub && <p class="text-light text-xs font-semibold uppercase tracking-widest -mt-1">{item.sub}</p>}
+            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
+            <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="text-teal-DEFAULT text-sm font-semibold hover:text-light transition-colors">{DISCOVERY_LABEL} →<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        ))}
+      </div>
+      <!-- STATISTIC PLACEHOLDER: a statistic about organizations adopting AI without written policies or clear decision rights could support Step 2. Choose one from the approved statistics sheet. -->
+
+      <p class="text-muted text-sm text-center mt-10 max-w-xl mx-auto animate-on-scroll">
+        Pricing is shared during or after your Discovery and Scoping Session.
+      </p>
+      <div class="text-center mt-6 animate-on-scroll">
+        <a href="/services/" class="btn-outline-teal">See All Services</a>
       </div>
     </div>
   </section>
@@ -524,8 +477,8 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
           </h2>
           <p class="text-muted leading-relaxed mb-4 mx-auto">
             Nikki Cates is the founder of Strategic Transformations Readiness Group and the creator of the UNMASK
-            diagnostic architecture. She leads STRG's training, Digital Readiness projects and frameworks,
-            and she is the person you work with from the first conversation on.
+            diagnostic architecture. She leads STRG's training and consulting, and she is the person you work with from the
+            first conversation on.
           </p>
           <p class="text-muted leading-relaxed mb-8 mx-auto">
             She brings years of operational practice, veteran leadership, published frameworks, and
@@ -552,7 +505,22 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
 
   <!-- URI callout removed Dec 5, 2026 (kept off client-facing pages); restore from git history if needed. -->
 
-  <!-- SRI callout removed for now; restore from git history (commit 866cd7d) when needed. -->
+  <!-- ─── SRI: RESEARCH ───────────────────────────────
+       SRI is PLANNED. Do not describe it as incorporated or as already operating. -->
+  <section id="research" class="section-pad bg-[#0c1525] scroll-mt-28">
+    <div class="container-mid text-center animate-on-scroll">
+      <span class="st-tag mb-4 inline-flex">Research</span>
+      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">The Structural Recalibration Institute</h2>
+      <p class="text-muted leading-relaxed mb-4 max-w-2xl mx-auto">
+        The Structural Recalibration Institute (SRI) is STRG's planned nonprofit research institute. It will study
+        who absorbs the cost when organizations adopt AI.
+      </p>
+      <p class="text-muted leading-relaxed max-w-2xl mx-auto">
+        With a client's consent, what we learn in STRG diagnostics will inform SRI's research.
+      </p>
+      <!-- STATISTIC PLACEHOLDER: a statistic about who carries the extra work when organizations adopt AI could support this section. Choose one from the approved statistics sheet. -->
+    </div>
+  </section>
 
 
   <!-- ─── FIRST AI POLICY STARTER SHEET SIGN-UP ─────── -->
@@ -568,8 +536,8 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../config/site';
         <span class="text-teal-DEFAULT">Discovery and Scoping Session.</span>
       </h2>
       <p class="text-muted text-lg leading-relaxed mb-10 max-w-xl mx-auto">
-        We'll talk through where your organization is, what you want to build, and which way
-        of working fits. You'll leave the call knowing your next step.
+        We'll talk through where your organization is, what you need, and the right first step.
+        Pricing is shared during or after the call. You'll leave knowing your next step.
       </p>
       <div class="flex flex-wrap justify-center gap-4">
         <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">

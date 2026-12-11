@@ -2,12 +2,13 @@
 import Layout from '../../layouts/Layout.astro';
 import { DISCOVERY_URL, DISCOVERY_LABEL } from '../../config/site';
 // Replaces /structural-burnout/services (Dec 5, 2026). The old URL redirects here (astro.config.mjs).
-// Rules for this page: no prices, no unapproved statistics, no partner or vendor names.
+// Rules for this page: no prices, rates, discounts or billing details; no unapproved statistics; no partner or vendor names.
+// Partners appear only by lane, after a signed agreement and their written permission (Dec 8, 2026 business plan).
 ---
 
 <Layout
   title="Services | Strategic Transformations Readiness Group"
-  description="Readiness training, Digital Readiness projects with ethical AI governance built in, and the UNMASK frameworks. Two ways to work with STRG on a project: Project and Handoff, or Project and Managed Operations."
+  description="Training first: Stewarding the Shift for organizations and the Leader Readiness Circle for solo leaders. After training: consulting, structural review (the UNMASK diagnostic), governance and policy, and fractional support."
   section="st"
   accentColor="teal"
 >
@@ -28,146 +29,111 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../../config/site';
           Ethical AI readiness and governance, built into the work.
         </h1>
         <p class="font-body text-base text-muted leading-relaxed mb-10 max-w-2xl mx-auto animate-on-scroll" style="animation-delay:0.1s">
-          Training for your people, Digital Readiness projects for your organization, and the frameworks behind both.
-          STRG is your single point of contact for all of it.
+          Every engagement starts with training. After training, we offer consulting, a structural review, governance and policy,
+          and fractional support. STRG is your single point of contact for all of it.
         </p>
         <div class="flex flex-wrap justify-center gap-4 animate-on-scroll" style="animation-delay:0.2s">
           <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-3.5 !px-7">{DISCOVERY_LABEL}</a>
-          <a href="#tiers" class="btn-outline-teal text-base !py-3.5">How Projects Work</a>
+          <a href="#after-training" class="btn-outline-teal text-base !py-3.5">After Training</a>
         </div>
       </div>
     </div>
   </section>
 
 
-  <!-- ─── METHODS AND TRAINING ─────────────────────── -->
+  <!-- ─── STEP 1: TRAINING ─────────────────────────── -->
   <section class="section-pad bg-[#0c1525]">
     <div class="container-wide">
       <div class="text-center mb-12 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">01 · Methods and Training</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Get your people ready.</h2>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-        {[
-          {
-            label: 'Stewarding the Shift',
-            tag: 'Training for organizations',
-            desc: 'Readiness training for your board, leaders, staff and volunteers, built on the UNMASK Leadership Architecture.',
-            href: '/speaking-training/',
-            cta: 'See the Training',
-          },
-          {
-            label: 'Leader Readiness Circle',
-            tag: 'Coaching for one-person organizations',
-            desc: 'An 8-week small-group training and coaching circle for solo leaders who want to grow their own confidence with AI first.',
-            href: '/readiness-circle/',
-            cta: 'See the Circle',
-          },
-          {
-            label: 'Keynotes and Briefings',
-            tag: 'For gatherings and boards',
-            desc: 'Stewarding the Shift as a keynote for your conference or all-hands, or as a briefing for your board and executive team.',
-            href: '/speaking-training/',
-            cta: 'Speaking & Training',
-          },
-        ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-            <span class="st-tag mx-auto">{item.tag}</span>
-            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
-            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
-            <a href={item.href} class="text-teal-DEFAULT text-sm font-semibold hover:text-light transition-colors">{item.cta} →</a>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ─── DIGITAL READINESS PROJECTS ───────────────── -->
-  <section class="section-pad">
-    <div class="container-wide">
-      <div class="text-center mb-12 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">02 · Digital Readiness Projects</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">From strategy to handoff.</h2>
-        <p class="text-muted text-sm mt-3 max-w-xl mx-auto">
-          Digital presence and AI readiness projects for mission-driven organizations and the professionals who lead them.
-        </p>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-        {[
-          { num: '1', label: 'Strategy', desc: 'We start with your mission, your people and what you want technology to do for them.' },
-          { num: '2', label: 'Plan', desc: 'We agree on scope, timeline and how AI will and will not be used.' },
-          { num: '3', label: 'Build', desc: 'We build your digital presence and AI tools, with your team in the loop.' },
-          { num: '4', label: 'Handoff', desc: 'Your team learns to run it, or STRG keeps running it for you.' },
-        ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-            <span class="font-heading text-3xl text-teal-DEFAULT/30 font-bold leading-none">{item.num}</span>
-            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
-            <p class="text-muted text-sm leading-relaxed">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ─── ETHICAL AI GOVERNANCE ────────────────────── -->
-  <section class="section-pad bg-[#0c1525]">
-    <div class="container-mid text-center animate-on-scroll">
-      <span class="st-tag mb-4 inline-flex">Ethical AI Governance</span>
-      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">Built into every project.</h2>
-      <p class="text-muted leading-relaxed mb-8 max-w-2xl mx-auto">
-        Every project includes the policies that keep AI use honest and safe. Organizations can also ask for this work on its own.
-      </p>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
-        {[
-          { label: 'AI Guardrails and Disclosure Policy', desc: 'Clear rules for how AI is used, and how you tell the people you serve.' },
-          { label: 'AI Use Policy', desc: 'A written policy your staff and volunteers can follow, with a human in the loop at every level.' },
-          { label: 'Decision Rights', desc: 'Who decides, who approves and who answers for AI decisions in your organization.' },
-        ].map((item) => (
-          <div class="card teal-hover flex flex-col gap-2">
-            <h3 class="font-heading text-lg font-bold text-teal-DEFAULT">{item.label}</h3>
-            <p class="text-muted text-sm leading-relaxed">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ─── PROJECT TIERS ─────────────────────────────── -->
-  <section id="tiers" class="section-pad scroll-mt-28">
-    <div class="container-wide">
-      <div class="text-center mb-12 animate-on-scroll">
-        <span class="st-tag mb-4 inline-flex">How Projects Work</span>
-        <h2 class="font-heading text-3xl md:text-4xl text-light">Two ways to work with us on a project.</h2>
+        <span class="st-tag mb-4 inline-flex">Step 1 · Training</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Every engagement starts here.</h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+        <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+          <span class="st-tag mx-auto">For organizations</span>
+          <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">Stewarding the Shift</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            Readiness training for your board, leaders, staff and volunteers, built on the UNMASK Leadership Architecture.
+            Delivered as a keynote, a team training or a board briefing.
+          </p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm">{DISCOVERY_LABEL}</a>
+            <a href="/speaking-training/" class="btn-outline-teal !text-sm">See the Training</a>
+          </div>
+        </div>
+        <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
+          <span class="st-tag mx-auto">For solo leaders</span>
+          <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">Leader Readiness Circle</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            An 8-week small-group circle, with training and coaching, for solo leaders who want to grow their own confidence with AI first.
+          </p>
+          <a href="/readiness-circle/" class="btn-outline-teal self-center !text-sm">See the Leader Readiness Circle</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── STEP 2: AFTER TRAINING ───────────────────── -->
+  <section id="after-training" class="section-pad scroll-mt-28">
+    <div class="container-wide">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="st-tag mb-4 inline-flex">Step 2 · After Training</span>
+        <h2 class="font-heading text-3xl md:text-4xl text-light">Put your readiness to work.</h2>
+        <p class="text-muted text-sm mt-3 max-w-xl mx-auto">
+          After training, we help you plan, look closely at how your organization works, write the policies, and carry out the plan.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-5xl mx-auto">
         {[
           {
-            tier: 'Tier 1',
-            label: 'Project and Handoff',
-            desc: 'We build it. Then we train your team to run it.',
-            after: 'After launch, your team owns the day-to-day work, with the training and written guides to keep it going.',
+            label: 'Consulting',
+            desc: 'We help your leaders decide how AI fits your mission, your people and your work, and what to do first.',
           },
           {
-            tier: 'Tier 2',
-            label: 'Project and Managed Operations',
-            desc: 'We build it. Then STRG manages the ongoing operations for you.',
-            after: 'After launch, STRG keeps it running, so your team can stay focused on the mission.',
+            label: 'Structural Review',
+            sub: 'The UNMASK diagnostic',
+            desc: 'We look at how work, decisions and authority move through your organization, find where strain sits and who carries it, and show you what AI is likely to speed up.',
+          },
+          {
+            label: 'Governance and Policy',
+            desc: 'We write your AI policies with you: an AI use policy your staff and volunteers can follow, AI guardrails and a disclosure policy for the people you serve, and clear decision rights for who decides, who approves and who answers for AI decisions. A human stays in the loop at every level.',
+          },
+          {
+            label: 'Fractional Support',
+            desc: 'Part-time, ongoing support from STRG while your team carries out the plan, for organizations that need steady help without a full-time hire.',
           },
         ].map((item) => (
           <div class="card teal-hover flex flex-col gap-3 text-center animate-on-scroll">
-            <span class="st-tag mx-auto">{item.tier}</span>
-            <h3 class="font-heading text-2xl font-bold text-teal-DEFAULT">{item.label}</h3>
-            <p class="text-light text-base leading-relaxed">{item.desc}</p>
-            <p class="text-muted text-sm leading-relaxed">{item.after}</p>
+            <h3 class="font-heading text-xl font-bold text-teal-DEFAULT">{item.label}</h3>
+            {item.sub && <p class="text-light text-xs font-semibold uppercase tracking-widest -mt-1">{item.sub}</p>}
+            <p class="text-muted text-sm leading-relaxed flex-1">{item.desc}</p>
+            <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="text-teal-DEFAULT text-sm font-semibold hover:text-light transition-colors">{DISCOVERY_LABEL} →<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
         ))}
       </div>
+      <!-- STATISTIC PLACEHOLDER: a statistic about organizations using AI without a written policy could support the Governance and Policy offer. Choose one from the approved statistics sheet. -->
       <p class="text-muted text-sm text-center mt-8 max-w-lg mx-auto animate-on-scroll">
-        Either way, STRG is your single point of contact from the first conversation on.
+        STRG is your single point of contact from the first conversation on. Pricing is shared during or after your Discovery and Scoping Session.
       </p>
+    </div>
+  </section>
+
+
+  <!-- ─── RESEARCH: SRI ────────────────────────────────
+       SRI is PLANNED. Do not describe it as incorporated or as already operating. -->
+  <section id="research" class="section-pad bg-[#0c1525] scroll-mt-28">
+    <div class="container-mid text-center animate-on-scroll">
+      <span class="st-tag mb-4 inline-flex">Research</span>
+      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">The Structural Recalibration Institute</h2>
+      <p class="text-muted leading-relaxed mb-4 max-w-2xl mx-auto">
+        The Structural Recalibration Institute (SRI) is STRG's planned nonprofit research institute. It will study
+        who absorbs the cost when organizations adopt AI.
+      </p>
+      <p class="text-muted leading-relaxed max-w-2xl mx-auto">
+        With a client's consent, findings from STRG diagnostics, including the structural review, will inform SRI's research.
+      </p>
+      <!-- STATISTIC PLACEHOLDER: a statistic about who carries the extra work when organizations adopt AI could support this section. Choose one from the approved statistics sheet. -->
     </div>
   </section>
 
@@ -175,10 +141,10 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../../config/site';
   <!-- ─── IP AND FRAMEWORKS ─────────────────────────── -->
   <section class="section-pad bg-[#0c1525]">
     <div class="container-mid text-center animate-on-scroll">
-      <span class="st-tag mb-4 inline-flex">03 · IP and Frameworks</span>
+      <span class="st-tag mb-4 inline-flex">Frameworks</span>
       <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">The frameworks behind the work.</h2>
       <p class="text-muted leading-relaxed mb-3 max-w-2xl mx-auto">
-        The UNMASK Blueprint books and the UNMASK Leadership Architecture shape every training and project we deliver.
+        The UNMASK Blueprint books and the UNMASK Leadership Architecture shape all of our training and consulting.
       </p>
       <p class="text-muted leading-relaxed mb-8 max-w-2xl mx-auto">
         Licensing for organizations is planned for the future.
@@ -197,8 +163,8 @@ import { DISCOVERY_URL, DISCOVERY_LABEL } from '../../config/site';
         <span class="text-teal-DEFAULT">Discovery and Scoping Session.</span>
       </h2>
       <p class="text-muted text-lg leading-relaxed mb-10 max-w-xl mx-auto">
-        We'll talk through where your organization is, what you want to build, and which way of working fits.
-        You'll leave the call knowing your next step.
+        We'll talk through where your organization is, what you need, and the right first step.
+        Pricing is shared during or after the call. You'll leave knowing your next step.
       </p>
       <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal text-base !py-4 !px-8">{DISCOVERY_LABEL} &rarr;</a>
     </div>

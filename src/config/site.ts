@@ -24,6 +24,7 @@ export const STARTER_SHEET_PAGE = '/starter-sheet/';
 
 // Leader Readiness Circle (/readiness-circle/; the old /coaching-circle/ URL redirects here). The founding rate runs through December 31, 2026.
 // Dollar amounts are not shown on the site (prices not final, Dec 5, 2026); the amounts live in Kit only.
+// Dec 8, 2026: the founding-rate wording and enroll buttons stay, by Nikki's decision.
 // From READINESS_CIRCLE_FULL_RATE_STARTS (midnight January 1, 2027, Eastern time) the page and the
 // homepage section switch to the full-rate products automatically: at build time, and in the
 // visitor's browser (components/RateSwitch.astro), so no rebuild is needed on the day.
@@ -44,7 +45,7 @@ export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGr
 export const BOOKING_SERVICES = [
   {
     name: 'Discovery and Scoping Session',
-    desc: 'For organizations and leaders exploring training, a Digital Readiness project, or AI governance.',
+    desc: 'For organizations and leaders exploring training, consulting, a structural review, governance and policy, or fractional support.',
     href: `${CALENDAR_URL}s/LBqZask5FE-Bm1Z03hX-4A2`,
   },
   {
