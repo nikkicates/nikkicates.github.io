@@ -20,7 +20,7 @@ const education = [
     status: 'Begins January 2027',
     degree: 'Master of Legal Studies (MLS)',
     school: 'William & Mary Law School',
-    note: 'Specialization: Law and Emerging Technologies',
+    note: 'Admitted. Specialization: Law and Emerging Technologies',
   },
   {
     status: 'In preparation, not yet certified',
@@ -33,7 +33,7 @@ const interests = [
   {
     label: 'Institutions and justice',
     items: [
-      'Institutional justice and structural inequality',
+      'Institutional justice, structural inequality and human rights',
       'Responsibility-Authority Asymmetry (RAA)',
       'Visibility-Authority Split (VAS)',
       'Institutional recalibration',
@@ -62,19 +62,20 @@ const engagement = [
   {
     label: 'Academic teaching interests',
     items: [
-      'AI ethics and governance for institutions',
-      'Religion, technology and public life',
-      'Womanist and liberation theology',
-      'Organizational justice and leadership',
+      'Religion and society: faith, civic duty and human rights in public life',
+      'AI ethics and governance, and what must remain human',
+      'Womanist ethics and theology',
+      'Leadership development',
+      'Adjunct and continuing education for adult learners',
     ],
   },
   {
     label: 'Research collaboration interests',
     items: [
       'Reliability and validity testing of the proposed RAA Index',
-      'How responsibility and authority shift when institutions adopt AI',
-      'Institutional transformation in healthcare and other mission-driven settings',
-      'Theological ethics and emerging technology law',
+      'AI governance and organizational justice',
+      'Institutional transformation in healthcare and other settings',
+      'Biblical and theological public scholarship',
     ],
   },
 ];
@@ -121,7 +122,7 @@ const link = 'text-teal-light underline hover:text-light transition-colors';
         Nikki Cates Miller, also known professionally as Nikki Cates, is an interdisciplinary scholar-practitioner and the CEO and Founder of Strategic Transformations Readiness Group.
       </p>
       <p class="text-muted text-base leading-relaxed mb-8 mx-auto lg:mx-0">
-        Her work asks how institutions assign responsibility, authority and visibility, and what happens to people when technology speeds those patterns up. She draws on theology, ethics, law and organizational practice, and brings that study to the leaders STRG serves.
+        Her work asks how institutions assign responsibility, authority and visibility, and what happens to people when technology speeds those patterns up. One question guides it: who absorbs the cost when institutions make decisions? She draws on theology, ethics, law and organizational practice, and brings that study to the leaders STRG serves.
       </p>
       <div class="flex flex-wrap justify-center lg:justify-start gap-4">
         <a href={ORCID_URL} target="_blank" rel="noopener noreferrer" class="btn-navy">ORCID Profile<span class="sr-only"> (opens in a new tab)</span></a>
@@ -216,12 +217,15 @@ const link = 'text-teal-light underline hover:text-light transition-colors';
 
         <article id="proposed-research" class="card border-t-4 !border-t-navy scroll-mt-28">
           <p class={label}>C · Proposed research requiring empirical validation</p>
-          <h3 class="font-heading text-2xl font-bold text-light mb-3">The RAA Index and the Recalibration Framework</h3>
+          <h3 class="font-heading text-2xl font-bold text-light mb-3">RAA, VAS and the Recalibration Framework</h3>
           <p class="text-muted leading-relaxed mb-4">
-            Responsibility-Authority Asymmetry describes the gap between the responsibility people are assigned and the authority they are granted. The proposed RAA Index is intended to make that gap measurable. The four-stage Recalibration Framework proposes how institutions could respond.
+            Responsibility-Authority Asymmetry (RAA) examines what happens when people are held accountable without the decision authority to match. The Visibility-Authority Split (VAS) names the gap between visible representation and binding institutional authority.
+          </p>
+          <p class="text-muted leading-relaxed mb-4">
+            The proposed RAA Index is intended to make the first gap measurable. The Recalibration Framework, grounded in womanist ethical thought, proposes how institutions could respond in four stages: Diagnosis, Deconstruction, Recalibration and Rebuilding.
           </p>
           <p class="text-muted text-sm leading-relaxed">
-            Status: conceptual. The RAA Index remains subject to empirical reliability and validity testing, and no findings about its effectiveness are claimed here.
+            Status: conceptual frameworks. The RAA Index remains subject to empirical reliability and validity testing, and no findings about its effectiveness are claimed here.
           </p>
         </article>
 
@@ -253,6 +257,9 @@ const link = 'text-teal-light underline hover:text-light transition-colors';
           </div>
         ))}
       </div>
+      <p class="text-muted text-center leading-relaxed mx-auto mb-6">
+        Nikki teaches toward informed judgment, intellectual courage and responsible action. She starts in plain language, then builds complexity through readings, cases and discussion.
+      </p>
       <p class="text-muted text-center mx-auto">
         For academic and research inquiries, <a href={CONTACT_PAGE} class={link}>visit the contact page</a> or email <a href={`mailto:${CONTACT_EMAIL}`} class={`${link} break-words`}>{CONTACT_EMAIL}</a>.
       </p>
