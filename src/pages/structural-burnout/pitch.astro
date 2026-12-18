@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 
 const revenueRows = [
   { line: 'High-Ticket Consulting Services', status: 'Active', model: 'Proposal-based · UNMASK Diagnostic, Recalibration, AI Audit, Retainer' },
-  { line: 'Speaking & Keynotes', status: 'Active', model: 'Proposal-based · 5 signature talks, conference and corporate circuit' },
+  { line: 'Speaking & Keynotes', status: 'Active', model: 'Proposal-based · keynote, team training, and board briefing' },
   { line: 'UNMASK Blueprint Series', status: 'Active', model: 'Individual + institutional licensing · 3 published volumes' },
   { line: 'URI Formation', status: 'Active', model: 'Proposal-based · justice-centered leadership formation, mission-aligned revenue' },
   { line: 'UNMASK Recalibrate App', status: 'In Development', model: 'Freemium · free SSS tier → premium LMI/RAA/ABAI access' },
@@ -36,8 +36,8 @@ const statusClass = (status: string) => {
         Pre-Seed · Founder-Built, Infrastructure-Backed
       </span>
       <h1 class="font-heading text-4xl md:text-6xl text-light font-bold mb-5 animate-on-scroll" style="animation-delay:0.1s">
-        The $88B Burnout Market Has No Structural Answer.
-        <span class="text-gold">We Built the Diagnostic For It.</span>
+        Burnout Is Often Treated as a Personal Problem.
+        <span class="text-gold">We Built a Structural Diagnostic.</span>
       </h1>
       <p class="text-muted text-base max-w-2xl mx-auto lg:mx-0 mb-10 animate-on-scroll" style="animation-delay:0.15s">
         Strategic Transformations Readiness Group is a structural burnout consultancy with a proprietary diagnostic framework,
@@ -50,32 +50,14 @@ const statusClass = (status: string) => {
         <a href="/structural-burnout/services" class="btn-outline-teal">View Service Architecture</a>
       </div>
       <p class="text-xs text-muted mt-6 max-w-2xl mx-auto lg:mx-0 animate-on-scroll italic">
-        Market figures are sourced from publicly available industry research. Projections are
+        Projections are
         forward-looking strategic modeling, not guarantees. Full investor deck available upon request after briefing.
       </p>
     </div>
   </section>
 
 
-  <!-- ─── KEY METRICS STRIP ─────────────────────────── -->
-  <section class="bg-surface border-y border-border py-8">
-    <div class="container-wide">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-        {[
-          { num: '$88B+',  label: 'Global Burnout Economic Cost', source: 'Gallup / WHO estimates' },
-          { num: '77%',    label: 'Workers Reporting Burnout',    source: 'Gallup State of Global Workplace' },
-          { num: '2–3×',  label: 'Salary Cost to Replace Burned-Out Employee', source: 'SHRM / industry research' },
-          { num: '$1.1T', label: 'US Productivity Loss from Disengagement', source: 'Gallup 2024 estimate' },
-        ].map((m) => (
-          <div>
-            <p class="font-heading text-3xl text-teal-DEFAULT font-bold">{m.num}</p>
-            <p class="text-light text-xs font-semibold mt-2 leading-snug">{m.label}</p>
-            <p class="text-muted text-xs mt-1 italic">{m.source}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
+  <!-- Market-figure strip removed Dec 18, 2026: the figures had no linked source. Restore from git history once sourced. -->
 
 
   <!-- ─── THE MARKET PROBLEM ───────────────────────── -->
@@ -84,12 +66,12 @@ const statusClass = (status: string) => {
       <div class="text-center mb-12 animate-on-scroll">
         <span class="st-tag mb-4 inline-flex">Market Problem</span>
         <h2 class="font-heading text-3xl md:text-4xl text-light">
-          A multi-billion dollar problem.<br/>
-          <span class="text-teal-DEFAULT">Zero structural solutions.</span>
+          A structural problem.<br/>
+          <span class="text-teal-DEFAULT">Mostly individual solutions.</span>
         </h2>
         <p class="text-muted text-sm mt-4 max-w-xl mx-auto">
-          The burnout market has generated massive investment, and virtually none of it
-          addresses the actual source of the problem.
+          Many responses to burnout focus on the individual. Our work looks at the structure
+          producing the strain.
         </p>
       </div>
 
@@ -97,19 +79,16 @@ const statusClass = (status: string) => {
         {[
           {
             label: 'Human Sustainability Vendors',
-            size: '$61B+ market',
             problem: 'Treats burnout as an individual issue disconnected from leadership architecture risk. Mindfulness apps, EAPs, resilience trainings. All downstream.',
-            failure: 'None of it changes the structure producing the exhaustion.',
+            failure: 'The structure producing the exhaustion can stay the same.',
           },
           {
             label: 'Traditional HR Consulting',
-            size: '$37B+ market',
             problem: 'Engagement surveys, pulse checks, policy recommendations. Measures symptoms without structural diagnosis.',
             failure: 'Output is a report. Not recalibration.',
           },
           {
             label: 'Culture & Sustainability Programs',
-            size: '$9.3B market',
             problem: 'Valuable but typically siloed. Addresses inclusion and support without diagnosing leadership architecture risk.',
             failure: 'People feel seen. Still burned out.',
           },
@@ -117,11 +96,10 @@ const statusClass = (status: string) => {
           <div class="card border-red-500/15 text-center animate-on-scroll">
             <div class="flex items-start justify-between mb-3 gap-3">
               <p class="font-heading text-light font-semibold">{item.label}</p>
-              <span class="text-xs text-muted border border-border rounded px-2 py-0.5 shrink-0">{item.size}</span>
             </div>
             <p class="text-muted text-sm mb-4 leading-relaxed">{item.problem}</p>
             <div class="border-t border-red-500/15 pt-3">
-              <p class="text-red-400/80 text-xs flex items-start gap-1.5">
+              <p class="text-red-400 text-xs flex items-start gap-1.5">
                 <span class="shrink-0">✗</span>{item.failure}
               </p>
             </div>
@@ -135,8 +113,8 @@ const statusClass = (status: string) => {
             Strategic Transformations Readiness Group fixes the design.
           </p>
           <p class="text-muted text-sm leading-relaxed">
-            The only practitioner-developed framework that treats burnout as a structural failure and delivers
-            a diagnostic and recalibration pathway that addresses it at the root - not downstream, not symptomatic.
+            A practitioner-developed framework that approaches burnout as a structural issue and offers
+            a diagnostic and recalibration pathway.
           </p>
         </div>
       </div>
@@ -163,8 +141,8 @@ const statusClass = (status: string) => {
             lived experience - the population most exposed to structural strain and least served by existing
             burnout solutions. The corporate consulting arm, the diagnostic instruments, and the enterprise
             licensing pipeline are where that tested intelligence is converted into a measurable, sellable
-            product. The community isn't a separate audience to manage around the corporate voice. It's the
-            validation source the corporate voice is built on.
+            product. The community shapes the work the corporate voice is built on. This is practice-based
+            learning, and formal empirical validation has not been done.
           </p>
         </div>
       </div>
@@ -201,7 +179,7 @@ const statusClass = (status: string) => {
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           {[
             { title: 'Vera — AI Diagnostic Engine', desc: 'Voiceflow + Airtable-integrated diagnostic tool. Delivers the entry Structural Strain Score without founder involvement in every intake.' },
-            { title: 'Four Scoreable Instruments', desc: 'Structural Strain Score, Leadership Masking Index, RAA Index, AI Burnout Accelerator Index. Licensable, standardized, and repeatable across sectors.' },
+            { title: 'Four Scoreable Instruments', desc: 'Structural Strain Score, Leadership Masking Index, RAA Index, AI Burnout Accelerator Index. Practitioner tools, subject to reliability and validity testing.' },
             { title: 'Agent-Operated Delivery Stack', desc: "Prospecting, nurture, and operations agents already run core GTM and client-ops workflows - proof the practice is being built to operate beyond one person's calendar." },
           ].map((c) => (
             <div class="bg-navy-DEFAULT rounded-lg p-6 border border-navy-light/30">
@@ -274,7 +252,7 @@ const statusClass = (status: string) => {
           {
             icon: '✍🏾',
             label: 'Practitioner-Scholar',
-            desc: 'Graduate work in Religions, Ethics & Public Intellectuals. Womanist theology as epistemological foundation.',
+            desc: 'Master of Religion and Public Life, Emory University, Candler School of Theology (2026). Womanist theology as epistemological foundation.',
           },
           {
             icon: '🏗️',
@@ -315,8 +293,8 @@ const statusClass = (status: string) => {
         <span class="st-tag mb-4 inline-flex">Seed Capital</span>
         <h2 class="font-heading text-3xl text-light">What this capital actually unlocks.</h2>
         <p class="text-muted text-sm mt-3 max-w-xl mx-auto">
-          ST is early-stage and founder-funded to date. The methodology is proven, documented, and generating
-          revenue. What's missing is not validation, it's access: the operating capital to reach the networks,
+          ST is early-stage and founder-funded to date. The methodology is documented and generating
+          revenue. Formal validation of the instruments is still ahead. This raise is about access: the operating capital to reach the networks,
           markets, and licensing infrastructure that turn a working practice into a scalable one.
         </p>
       </div>

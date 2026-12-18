@@ -14,6 +14,8 @@ interface Props {
   noindex?: boolean;
   /** Optional line shown under the STRG name in the footer. */
   footerTagline?: string;
+  /** Optional schema.org structured data for the page. */
+  jsonLd?: object;
 }
 
 const {
@@ -21,10 +23,11 @@ const {
   description = 'Strategic Transformations Readiness Group: Ethical AI readiness and governance for mission-driven organizations. Founded by Nikki Cates, author, speaker, and Army veteran.',
   section = 'home',
   accentColor = 'teal',
-  image = '/og-default.jpg',
+  image = '/images/nikki-cates-speaker.png',
   fullTitle = false,
   noindex = false,
   footerTagline,
+  jsonLd,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -44,7 +47,7 @@ const pageTitle = fullTitle ? title : `${title} | ${titleSuffix}`;
     <!-- SEO -->
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <meta name="author" content="Nikki Cates" />
+    <meta name="author" content="Nikki Cates Miller" />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
 
     <!-- Open Graph -->
@@ -59,6 +62,9 @@ const pageTitle = fullTitle ? title : `${title} | ${titleSuffix}`;
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL(image, Astro.site)} />
+
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
