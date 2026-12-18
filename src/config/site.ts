@@ -78,4 +78,9 @@ export const BOOKING_NOTE = 'Choose a Discovery and Scoping Session, pilot inter
 export const DISCOVERY_URL = `${CALENDAR_URL}s/LBqZask5FE-Bm1Z03hX-4A2`;
 export const DISCOVERY_LABEL = 'Book a Discovery and Scoping Session';
 
+// Research & Scholarship page and the founder's scholarly profiles.
+export const RESEARCH_PAGE = '/research/';
+export const ORCID_URL = 'https://orcid.org/0009-0007-1789-6316';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/nikkicatesmiller/';
+
 export const TAGLINE = 'Ethical AI readiness and governance for mission-driven organizations';

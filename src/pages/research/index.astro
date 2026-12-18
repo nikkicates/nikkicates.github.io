@@ -1,0 +1,277 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { CONTACT_EMAIL, CONTACT_PAGE, DISCOVERY_LABEL, DISCOVERY_URL, LINKEDIN_URL, ORCID_URL } from '../../config/site';
+import { graph, organization, person, volumes, PERSON_ID } from '../../config/schema';
+
+// Rules for this page (set Dec 18, 2026):
+// - The MRPL thesis is not cleared for public distribution. Title and summary only: no file, DOI or link.
+// - Never imply independent peer review. The RAA Index is untested for reliability and validity.
+// - The MLS has not started and the AIGP is not earned. Update both here and in config/schema.ts.
+// - The Structural Recalibration Institute is proposed only: not established, incorporated or funded.
+// - Keep diagnostic items, scoring and methods off this page.
+
+const education = [
+  {
+    status: 'Completed 2026',
+    degree: 'Master of Religion and Public Life (MRPL)',
+    school: 'Emory University, Candler School of Theology',
+  },
+  {
+    status: 'Begins January 2027',
+    degree: 'Master of Legal Studies (MLS)',
+    school: 'William & Mary Law School',
+    note: 'Specialization: Law and Emerging Technologies',
+  },
+  {
+    status: 'In preparation, not yet certified',
+    degree: 'Artificial Intelligence Governance Professional (AIGP)',
+    school: 'IAPP certification',
+  },
+];
+
+const interests = [
+  {
+    label: 'Institutions and justice',
+    items: [
+      'Institutional justice and structural inequality',
+      'Responsibility-Authority Asymmetry (RAA)',
+      'Visibility-Authority Split (VAS)',
+      'Institutional recalibration',
+    ],
+  },
+  {
+    label: 'Technology, ethics and law',
+    items: [
+      'Artificial intelligence ethics and governance',
+      'Emerging technology law',
+      'Human dignity and collective flourishing',
+    ],
+  },
+  {
+    label: 'Theology and interpretation',
+    items: [
+      'Womanist and liberation theology',
+      'Systematic theology',
+      'Biblical interpretation',
+      'Christian eschatology',
+    ],
+  },
+];
+
+const engagement = [
+  {
+    label: 'Academic teaching interests',
+    items: [
+      'AI ethics and governance for institutions',
+      'Religion, technology and public life',
+      'Womanist and liberation theology',
+      'Organizational justice and leadership',
+    ],
+  },
+  {
+    label: 'Research collaboration interests',
+    items: [
+      'Reliability and validity testing of the proposed RAA Index',
+      'How responsibility and authority shift when institutions adopt AI',
+      'Institutional transformation in healthcare and other mission-driven settings',
+      'Theological ethics and emerging technology law',
+    ],
+  },
+];
+
+const jump = [
+  { href: '#scholarly-work', label: 'A · Scholarly work' },
+  { href: '#practitioner-frameworks', label: 'B · Practitioner frameworks' },
+  { href: '#proposed-research', label: 'C · Proposed research' },
+  { href: '#future-initiatives', label: 'D · Future initiatives' },
+];
+
+const label = 'font-body text-xs font-bold uppercase tracking-widest text-teal-light mb-2';
+const link = 'text-teal-light underline hover:text-light transition-colors';
+---
+
+<Layout
+  title="Research & Scholarship | Nikki Cates Miller"
+  fullTitle
+  description="Research and scholarship of Nikki Cates Miller, founder of STRG: AI ethics and governance, institutional justice, and theology in organizational practice."
+  section="st"
+  accentColor="teal"
+  jsonLd={graph(
+    {
+      '@type': 'ProfilePage',
+      name: 'Research & Scholarship',
+      url: 'https://strategictransformations.net/research/',
+      mainEntity: { '@id': PERSON_ID },
+    },
+    person,
+    organization,
+  )}
+>
+
+  <!-- HERO -->
+  <section class="relative py-20 md:py-24 overflow-hidden">
+    <div class="absolute inset-0 bg-st-gradient"></div>
+    <div class="absolute left-0 top-0 bottom-0 w-[3px] bg-navy"></div>
+    <div class="container-mid relative z-10 text-center lg:text-left">
+      <span class="st-tag mb-5 inline-flex">Research &amp; Scholarship</span>
+      <h1 class="font-heading text-4xl md:text-5xl text-light font-bold mb-5">
+        The scholarship behind the practice.
+      </h1>
+      <p class="text-light text-lg leading-relaxed mb-4 mx-auto lg:mx-0">
+        Nikki Cates Miller, also known professionally as Nikki Cates, is an interdisciplinary scholar-practitioner and the CEO and Founder of Strategic Transformations Readiness Group.
+      </p>
+      <p class="text-muted text-base leading-relaxed mb-8 mx-auto lg:mx-0">
+        Her work asks how institutions assign responsibility, authority and visibility, and what happens to people when technology speeds those patterns up. She draws on theology, ethics, law and organizational practice, and brings that study to the leaders STRG serves.
+      </p>
+      <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+        <a href={ORCID_URL} target="_blank" rel="noopener noreferrer" class="btn-navy">ORCID Profile<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" class="btn-navy">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <p class="text-muted text-sm mt-5 mx-auto lg:mx-0">ORCID iD: 0009-0007-1789-6316</p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section-pad" aria-labelledby="education-heading">
+    <div class="container-wide">
+      <h2 id="education-heading" class="font-heading text-3xl md:text-4xl text-light text-center mb-10">Education and professional study</h2>
+      <ul class="grid grid-cols-1 md:grid-cols-3 gap-5 list-none">
+        {education.map((e) => (
+          <li class="card flex flex-col gap-3 text-center">
+            <p class={`${label} mx-auto`}>{e.status}</p>
+            <h3 class="font-heading text-xl font-bold text-light">{e.degree}</h3>
+            <p class="text-muted text-sm leading-relaxed mx-auto">{e.school}</p>
+            {e.note && <p class="text-muted text-sm leading-relaxed mx-auto">{e.note}</p>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section class="section-pad bg-[#0c1525]" aria-labelledby="interests-heading">
+    <div class="container-wide">
+      <h2 id="interests-heading" class="font-heading text-3xl md:text-4xl text-light text-center mb-10">Research interests</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {interests.map((group) => (
+          <div class="card">
+            <h3 class="font-heading text-xl font-bold text-light mb-4">{group.label}</h3>
+            <ul class="space-y-2 list-none">
+              {group.items.map((item) => <li class="text-muted text-sm leading-relaxed">{item}</li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- THE WORK, BY STATUS -->
+  <section class="section-pad" aria-labelledby="work-heading">
+    <div class="container-mid">
+      <div class="text-center mb-10">
+        <h2 id="work-heading" class="font-heading text-3xl md:text-4xl text-light mb-4">Where each piece of work stands</h2>
+        <p class="text-muted leading-relaxed mx-auto mb-6">
+          Completed scholarship, practitioner tools, proposed research and future plans are different things. They are listed separately here.
+        </p>
+        <nav aria-label="Jump to a category" class="flex flex-wrap justify-center gap-3">
+          {jump.map((j) => <a href={j.href} class="st-tag !text-teal-light hover:bg-navy transition-colors">{j.label}</a>)}
+        </nav>
+      </div>
+
+      <div class="space-y-6">
+        <article id="scholarly-work" class="card border-t-4 !border-t-navy scroll-mt-28">
+          <p class={label}>A · Established scholarly work</p>
+          <h3 class="font-heading text-2xl font-bold text-light mb-3">MRPL thesis, Emory University (2026)</h3>
+          <p class="font-heading italic text-light text-lg leading-relaxed mb-4">
+            Recalibrating the Architecture: A Womanist Framework for Institutional Transformation in the Age of AI, Illustrated Through Healthcare
+          </p>
+          <p class="text-muted leading-relaxed mb-4">
+            The thesis develops a womanist-informed framework for diagnosing and transforming institutions, with healthcare as its illustration. It examines Responsibility-Authority Asymmetry (RAA), the Visibility-Authority Split (VAS) and institutional recalibration.
+          </p>
+          <p class="text-muted text-sm leading-relaxed">
+            Status: completed as graduate degree work. It has not undergone independent peer review, and the full text is not publicly available.
+          </p>
+        </article>
+
+        <article id="practitioner-frameworks" class="card border-t-4 !border-t-navy scroll-mt-28">
+          <p class={label}>B · Practitioner-oriented proprietary frameworks</p>
+          <h3 class="font-heading text-2xl font-bold text-light mb-3">UNMASK Leadership Architecture and The UNMASK Blueprint Series</h3>
+          <p class="text-muted leading-relaxed mb-5">
+            Nikki created the UNMASK Leadership Architecture and wrote the three-volume series that carries it into practice. The books, frameworks and associated diagnostic tools are proprietary and written for leaders. They support reflection and planning, and they have not been independently validated.
+          </p>
+          <ul class="grid grid-cols-1 sm:grid-cols-3 gap-5 list-none mb-6">
+            {volumes.map((v) => (
+              <li>
+                <a href={`/books/#vol-${v.number}`} class="flex sm:flex-col items-center gap-4 sm:text-center group">
+                  <img src={`/images/vol-${v.number}-cover.png`} alt="" width="140" height="196" class="w-20 sm:w-28 h-auto rounded-md shadow-lg shrink-0" loading="lazy" />
+                  <span class="text-light text-sm leading-relaxed group-hover:underline">
+                    <span class="block text-muted text-xs mb-1">Volume {v.number}</span>{v.title}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href="/books/" class={`${link} text-sm font-semibold`}>See the UNMASK Blueprint Series</a>
+        </article>
+
+        <article id="proposed-research" class="card border-t-4 !border-t-navy scroll-mt-28">
+          <p class={label}>C · Proposed research requiring empirical validation</p>
+          <h3 class="font-heading text-2xl font-bold text-light mb-3">The RAA Index and the Recalibration Framework</h3>
+          <p class="text-muted leading-relaxed mb-4">
+            Responsibility-Authority Asymmetry describes the gap between the responsibility people are assigned and the authority they are granted. The proposed RAA Index is intended to make that gap measurable. The four-stage Recalibration Framework proposes how institutions could respond.
+          </p>
+          <p class="text-muted text-sm leading-relaxed">
+            Status: conceptual. The RAA Index remains subject to empirical reliability and validity testing, and no findings about its effectiveness are claimed here.
+          </p>
+        </article>
+
+        <article id="future-initiatives" class="card border-t-4 !border-t-navy scroll-mt-28">
+          <p class={label}>D · Future research initiatives</p>
+          <h3 class="font-heading text-2xl font-bold text-light mb-3">Structural Recalibration Institute (proposed)</h3>
+          <p class="text-muted leading-relaxed mb-4">
+            Nikki is developing the vision for the Structural Recalibration Institute, a proposed nonprofit interdisciplinary research organization.
+          </p>
+          <p class="text-muted text-sm leading-relaxed">
+            Status: a future initiative. The Institute has not been established and is not operating.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHING AND COLLABORATION -->
+  <section class="section-pad bg-[#0c1525]" aria-labelledby="collaborate-heading">
+    <div class="container-wide">
+      <h2 id="collaborate-heading" class="font-heading text-3xl md:text-4xl text-light text-center mb-10">Teaching and collaboration</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto mb-8">
+        {engagement.map((group) => (
+          <div class="card">
+            <h3 class="font-heading text-xl font-bold text-light mb-4">{group.label}</h3>
+            <ul class="space-y-2 list-none">
+              {group.items.map((item) => <li class="text-muted text-sm leading-relaxed">{item}</li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="text-muted text-center mx-auto">
+        For academic and research inquiries, <a href={CONTACT_PAGE} class={link}>visit the contact page</a> or email <a href={`mailto:${CONTACT_EMAIL}`} class={`${link} break-words`}>{CONTACT_EMAIL}</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- BACK TO PRACTICE -->
+  <section class="py-20">
+    <div class="container-narrow text-center">
+      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5">Bring this thinking into your organization.</h2>
+      <p class="text-muted text-lg leading-relaxed mb-8 mx-auto">
+        STRG turns this study into readiness training, ethical AI governance and policy, and Digital Readiness projects for mission-driven organizations.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">{DISCOVERY_LABEL}<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="/services/" class="btn-outline-teal">See Services</a>
+        <a href="/speaking-training/" class="btn-outline-teal">Speaking &amp; Training</a>
+      </div>
+    </div>
+  </section>
+
+</Layout>

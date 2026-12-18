@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { books, graph, organization, person } from '../../config/schema';
 ---
 
 <Layout
@@ -7,6 +8,7 @@ import Layout from '../../layouts/Layout.astro';
   description="The UNMASK Blueprint trilogy is the UNMASK Leadership Architecture in book form: three volumes moving from individual to institutional to collective recalibration. Print, eBook, and app."
   section="st"
   accentColor="teal"
+  jsonLd={graph(...books, person, organization)}
 >
 
   <!-- HERO -->
@@ -26,8 +28,8 @@ import Layout from '../../layouts/Layout.astro';
       <p class="text-muted text-base max-w-2xl mx-auto lg:mx-0 mb-10 animate-on-scroll" style="animation-delay:0.12s">
         Published under Nikki Cates LLC and Strategic Transformations, the UNMASK Blueprint trilogy is a
         multi-format intellectual framework available in print, eBook, and interactive app. Each volume builds
-        on the proprietary UNMASK Framework: a diagnostic and recalibration methodology that identifies hidden
-        strains and rebuilds authentic leadership capacity.
+        on the proprietary UNMASK Framework: a diagnostic and recalibration methodology designed to help
+        leaders name hidden strains and rebuild authentic leadership capacity.
       </p>
       <a href="https://recalibratehere.com/manual-checkout" target="_blank" rel="noopener" class="btn-teal animate-on-scroll" style="animation-delay:0.2s">
         Access the Series
@@ -82,7 +84,7 @@ import Layout from '../../layouts/Layout.astro';
                   <span class="text-teal-DEFAULT shrink-0 font-bold">→</span>
                   <div>
                     <p class="text-light text-sm font-semibold">Leadership Masking Index (LMI)</p>
-                    <p class="text-muted text-xs">Identifies the masks leaders wear and the structural conditions demanding they wear them.</p>
+                    <p class="text-muted text-xs">Helps leaders name the masks they wear and the structural conditions demanding they wear them.</p>
                   </div>
                 </div>
               </div>
@@ -131,8 +133,8 @@ import Layout from '../../layouts/Layout.astro';
                 Volume 2 moves to organizational architecture, diagnosing and repairing systemic failures that
                 amplify burnout including authority gaps and AI-accelerated overload. It introduces the
                 <span class="text-light font-semibold">Responsibility-Authority Asymmetry (RAA) Index</span> and
-                the <span class="text-light font-semibold">AI Acceleration Burnout Index</span>, providing
-                concrete metrics for institutional health in the AI era.
+                the <span class="text-light font-semibold">AI Acceleration Burnout Index</span>, practitioner
+                tools for examining institutional health in the AI era.
               </p>
 
               <p class="text-muted text-sm leading-relaxed">
@@ -146,8 +148,8 @@ import Layout from '../../layouts/Layout.astro';
                 <p class="font-body text-xs font-bold uppercase tracking-widest text-muted mb-3">Key Diagnostic Tools</p>
                 <div class="space-y-2">
                   {[
-                    { tool: 'RAA Index', desc: 'Measures the gap between responsibility assigned and authority granted.' },
-                    { tool: 'AI Acceleration Burnout Index', desc: 'Quantifies how AI-era overload compounds existing structural strain.' },
+                    { tool: 'RAA Index', desc: 'Examines the gap between responsibility assigned and authority granted.' },
+                    { tool: 'AI Acceleration Burnout Index', desc: 'Explores how AI-era overload can compound existing structural strain.' },
                     { tool: 'The Three Leaks', desc: 'Identifies the three primary energy drains embedded in hierarchical structures.' },
                   ].map((t) => (
                     <div class="flex items-start gap-3 p-3 bg-surface border border-border rounded-md">
@@ -207,7 +209,7 @@ import Layout from '../../layouts/Layout.astro';
                 <p class="font-body text-xs font-bold uppercase tracking-widest text-muted mb-3">Key Concepts</p>
                 <div class="space-y-2">
                   {[
-                    { tool: 'Canary Signal', desc: 'Detects early-warning signs of collective structural collapse before the breaking point.' },
+                    { tool: 'Canary Signal', desc: 'Looks for early-warning signs of collective structural strain before the breaking point.' },
                     { tool: 'Load Path Analysis', desc: 'Maps how systemic weight is distributed and redistributed across the collective.' },
                     { tool: 'Greene Legacy Framework', desc: 'Lessons from history as a strategic foundation for collective recalibration.' },
                   ].map((t) => (
@@ -240,6 +242,18 @@ import Layout from '../../layouts/Layout.astro';
   </section>
 
 
+  <!-- STATUS OF THE TOOLS -->
+  <section class="pb-16">
+    <div class="container-mid text-center">
+      <p class="text-muted text-sm leading-relaxed mx-auto">
+        The indexes and tools in this series are practitioner resources for reflection and planning. They have not been
+        independently validated, and the RAA Index remains subject to reliability and validity testing.
+        <a href="/research/" class="text-teal-light underline hover:text-light transition-colors">See the research behind the series</a>.
+      </p>
+    </div>
+  </section>
+
+
   <!-- GET ALL THREE -->
   <section id="licensing" class="py-10 bg-[#0c1525] border-y border-border scroll-mt-28">
     <div class="container-mid text-center animate-on-scroll">
@@ -249,7 +263,7 @@ import Layout from '../../layouts/Layout.astro';
         Licensing for organizations is planned. Ask about it in your Discovery and Scoping Session.
       </p>
       <a href="https://recalibratehere.com/manual-checkout" target="_blank" rel="noopener"
-         class="btn-teal !text-base !py-3.5 !px-8">
+         class="btn-teal !text-[1rem] !py-3.5 !px-8">
         Access the UNMASK Checkout
       </a>
     </div>

@@ -1,6 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { WEBINAR_AGENDA_URL, AI_STARTER_LAB_PAGE } from '../../config/site';
+import { WEBINAR_AGENDA_URL, AI_STARTER_LAB_PAGE, BOOKING_SERVICES, DISCOVERY_URL, DISCOVERY_LABEL } from '../../config/site';
+
+const speakingInquiry = BOOKING_SERVICES.find((s) => s.name === 'Speaking Inquiry')!.href;
 
 // Past event. Stewarding the Shift took place on November 21, 2026. Registration links and the
 // Event structured data were removed. The page stays live because /ai-starter-lab/ links here.
@@ -25,9 +27,9 @@ const details = [
       <div class="text-center mb-10 animate-on-scroll">
         <span class="st-tag mb-4 inline-flex">Past Webinar</span>
         <h1 class="font-heading text-3xl md:text-5xl text-light mb-5 leading-tight">
-          Stewarding the Shift: <span class="text-teal">What Readiness Looks Like for Your Mission</span>
+          Stewarding the Shift: <span class="text-teal-light">What Readiness Looks Like for Your Mission</span>
         </h1>
-        <p class="text-teal font-semibold text-lg mx-auto">
+        <p class="text-teal-light font-semibold text-lg mx-auto">
           This webinar took place on Saturday, November 21, 2026, on Zoom.
         </p>
       </div>
@@ -41,14 +43,14 @@ const details = [
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-12 animate-on-scroll" style="animation-delay:0.1s">
         {details.map((d) => (
           <div class="card text-center !py-4 !px-3">
-            <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">{d.label}</p>
+            <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-light mb-1">{d.label}</p>
             <p class="text-light text-sm leading-snug">{d.value}</p>
           </div>
         ))}
       </div>
 
       <div class="max-w-2xl mx-auto text-center mb-12 animate-on-scroll" style="animation-delay:0.15s">
-        <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-4">About the session</p>
+        <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-light mb-4">About the session</p>
         <p class="text-light text-base md:text-lg leading-relaxed mb-6">
           AI is already showing up in mission-driven and faith-based organizations, officially or unofficially. When it arrives without a plan, the weight often lands on the people who hold the mission together.
         </p>
@@ -61,7 +63,7 @@ const details = [
       </div>
 
       <div class="card max-w-2xl mx-auto text-center mb-12 animate-on-scroll" style="animation-delay:0.18s">
-        <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-2">Attendee gift: AI Starter Lab</p>
+        <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-light mb-2">Attendee gift: AI Starter Lab</p>
         <p class="text-light text-base leading-relaxed mb-5">
           A free, hands-on practice space for people who serve missions: house rules for safe AI use, starter prompts for your role, a prompt builder, and a seven-day practice challenge.
         </p>
@@ -71,9 +73,21 @@ const details = [
       <div class="card max-w-2xl mx-auto flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left mb-12 animate-on-scroll" style="animation-delay:0.2s">
         <img src="/images/nikki-cates.png" alt="Nikki Cates" width="96" height="96" class="w-24 h-24 rounded-full object-cover object-top shrink-0 border-2 border-teal/40" loading="lazy" />
         <div>
-          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal mb-1">Presenter</p>
+          <p class="font-body text-xs font-bold uppercase tracking-widest text-teal-light mb-1">Presenter</p>
           <p class="font-heading text-xl text-light font-semibold">Nikki Cates</p>
           <p class="text-muted text-sm">Founder and CEO, Strategic Transformations Readiness Group</p>
+        </div>
+      </div>
+
+      <!-- Evergreen next step, in place of the expired registration link -->
+      <div class="text-center">
+        <h2 class="font-heading text-2xl md:text-3xl text-light mb-4">Bring Stewarding the Shift to your organization.</h2>
+        <p class="text-muted leading-relaxed mb-6 mx-auto">
+          Available as a keynote, team training, or board briefing. <a href="/speaking-training/" class="text-teal-light underline hover:text-light transition-colors">See Speaking &amp; Training</a>.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href={DISCOVERY_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">{DISCOVERY_LABEL}<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href={speakingInquiry} target="_blank" rel="noopener noreferrer" class="btn-outline-teal">Speaking Inquiry<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </div>
 

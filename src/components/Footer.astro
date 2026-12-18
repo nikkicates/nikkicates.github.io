@@ -4,7 +4,7 @@ interface Props {
   tagline?: string;
 }
 const { section = 'home', tagline } = Astro.props;
-import { DISCOVERY_URL, CONTACT_EMAIL, CONTACT_PAGE, TAGLINE } from '../config/site';
+import { DISCOVERY_URL, CONTACT_EMAIL, CONTACT_PAGE, LINKEDIN_URL, ORCID_URL, RESEARCH_PAGE, TAGLINE } from '../config/site';
 
 const isURI = section === 'uri';
 ---
@@ -16,7 +16,7 @@ const isURI = section === 'uri';
       <!-- Brand column -->
       <div class="md:col-span-1">
         <p class="font-heading text-lg font-semibold text-light mb-3">
-          Nikki <span class={isURI ? '' : 'text-teal-DEFAULT'} style={isURI ? 'color:#d97706' : undefined}>Cates</span>
+          Nikki <span class={isURI ? '' : 'text-teal-DEFAULT'} style={isURI ? 'color:#d97706' : undefined}>Cates Miller</span>
         </p>
         <p class="text-muted text-sm leading-relaxed mb-4">
           Founder, Strategic Transformations Readiness Group · Author · Speaker · Army Veteran
@@ -53,6 +53,7 @@ const isURI = section === 'uri';
             { href: '/speaking-training/', label: 'Speaking & Training', external: false },
             { href: '/readiness-circle/', label: 'Leader Readiness Circle', external: false },
             { href: '/books/', label: 'UNMASK Blueprint Series', external: false },
+            { href: RESEARCH_PAGE, label: 'Research & Scholarship', external: false },
           ].map((l) => (
             <li>
               <a
@@ -94,7 +95,7 @@ const isURI = section === 'uri';
 
         <div class="mt-6 space-y-2 flex flex-col items-center gap-3">
           <a
-            href="https://www.linkedin.com/in/nikkicatesmiller"
+            href={LINKEDIN_URL}
             target="_blank"
             rel="noopener"
             class="flex items-center justify-center gap-2 text-xs text-muted hover:text-light transition-colors"
@@ -116,13 +117,13 @@ const isURI = section === 'uri';
             YouTube
           </a>
           <a
-            href="https://orcid.org/0009-0007-1789-6316"
+            href={ORCID_URL}
             target="_blank"
             rel="noopener"
             class="flex items-center justify-center gap-2 text-xs text-muted hover:text-light transition-colors"
           >
             <img
-              alt="ORCID iD"
+              alt=""
               src="https://orcid.org/sites/default/files/images/orcid_16x16.png"
               style="width:14px;height:14px;"
             />

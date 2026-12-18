@@ -57,7 +57,7 @@ p { max-width: 68ch; }
   display: inline-flex; align-items: center; gap: 0.4rem;
   font-family: 'Inter', sans-serif; font-size: 0.7rem; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase;
-  color: #0D9E8A; border: 1px solid rgba(13,158,138,0.4);
+  color: #3DBBA8; border: 1px solid rgba(13,158,138,0.4);
   padding: 0.25rem 0.75rem; border-radius: 2px;
 }
 
@@ -75,18 +75,19 @@ p { max-width: 68ch; }
   font-family: 'Inter', sans-serif; font-size: 0.75rem; line-height: 1.5;
   color: #94a3b8; margin-top: 0.75rem; max-width: 28rem; margin-inline: auto;
 }
+/* Primary button in the primary brand color (#064680). The class name is kept so pages need no edits. */
 .btn-teal {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  background: #0D9E8A; color: #fff; font-family: 'Inter', sans-serif;
+  background: #064680; color: #fff; font-family: 'Inter', sans-serif;
   font-weight: 700; font-size: 0.9rem; letter-spacing: 0.04em;
   padding: 0.85rem 2rem; border-radius: 4px;
-  border: none; cursor: pointer; text-decoration: none;
+  border: 1px solid #2A7CA3; cursor: pointer; text-decoration: none;
   transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
 }
 .btn-teal:hover {
-  background: #3DBBA8;
+  background: #043058;
   transform: translateY(-1px);
-  box-shadow: 0 8px 24px rgba(13,158,138,0.35);
+  box-shadow: 0 8px 24px rgba(6,70,128,0.35);
 }
 
 .btn-navy {
@@ -98,7 +99,7 @@ p { max-width: 68ch; }
   transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
 }
 .btn-navy:hover {
-  background: #2A7CA3;
+  background: #043058;
   transform: translateY(-1px);
   box-shadow: 0 8px 24px rgba(6,70,128,0.35);
 }
@@ -119,7 +120,7 @@ p { max-width: 68ch; }
 
 .btn-outline-teal {
   display: inline-flex; align-items: center; gap: 0.5rem;
-  background: transparent; color: #0D9E8A; font-family: 'Inter', sans-serif;
+  background: transparent; color: #3DBBA8; font-family: 'Inter', sans-serif;
   font-weight: 700; font-size: 0.9rem; letter-spacing: 0.04em;
   padding: 0.85rem 2rem; border-radius: 4px;
   border: 1px solid #0D9E8A; cursor: pointer; text-decoration: none;
