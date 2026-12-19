@@ -40,6 +40,9 @@ export const READINESS_CIRCLE_UPDATES_URL = 'https://strategic-transformations-r
 // Remove the box in src/pages/index.astro (search "PARTNER INTEREST BOX") when the call closes.
 export const PARTNER_INTEREST_URL = 'https://strategic-transformations-readiness-group.kit.com/partnerinterest';
 
+// Published Kit page "STRG Friday Newsletter Sign-up 2027" (form 10357017). Linked from the homepage.
+export const NEWSLETTER_URL = 'https://strategic-transformations-readiness-group.kit.com/newsletter';
+
 // Microsoft Bookings page (discovery calls, speaking inquiries, and other appointments).
 export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/';
 
