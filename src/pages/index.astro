@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import StarterSheetSignup from '../components/StarterSheetSignup.astro';
-import { DISCOVERY_URL, DISCOVERY_LABEL, RESEARCH_PAGE } from '../config/site';
+import { DISCOVERY_URL, DISCOVERY_LABEL, RESEARCH_PAGE, NEWSLETTER_URL } from '../config/site';
 import { graph, organization, person } from '../config/schema';
 ---
 
@@ -564,6 +564,23 @@ import { graph, organization, person } from '../config/schema';
 
   <!-- ─── FIRST AI POLICY STARTER SHEET SIGN-UP ─────── -->
   <StarterSheetSignup />
+
+
+  <!-- ─── FRIDAY NEWSLETTER SIGN-UP ─────────────────── -->
+  <section id="newsletter" class="py-16 md:py-20 scroll-mt-28 border-t border-border/40">
+    <div class="container-narrow text-center animate-on-scroll">
+      <span class="st-tag mb-4 inline-flex">Newsletter</span>
+      <h2 class="font-heading text-3xl md:text-4xl text-light mb-5 leading-tight">
+        Get the STRG Friday Newsletter
+      </h2>
+      <p class="text-muted text-lg leading-relaxed max-w-xl mx-auto mb-8">
+        Sign up to receive the Strategic Transformations Readiness Group newsletter in your inbox every Friday.
+      </p>
+      <a href={NEWSLETTER_URL} target="_blank" rel="noopener noreferrer" class="btn-teal">
+        Sign up for the newsletter<span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </div>
+  </section>
 
 
   <!-- ─── FINAL CTA ─────────────────────────────────── -->

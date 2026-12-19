@@ -36,6 +36,9 @@ export const READINESS_CIRCLE_PLAN_URL = 'https://strategic-transformations-read
 // "Not ready yet? Get updates" goes to this program's Kit updates form (uid 297cf8df49).
 export const READINESS_CIRCLE_UPDATES_URL = 'https://strategic-transformations-readiness-group.kit.com/297cf8df49';
 
+// Published Kit page "STRG Friday Newsletter Sign-up 2027" (form 10357017). Linked from the homepage.
+export const NEWSLETTER_URL = 'https://strategic-transformations-readiness-group.kit.com/newsletter';
+
 // Microsoft Bookings page (discovery calls, speaking inquiries, and other appointments).
 export const CALENDAR_URL = 'https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/';
 
