@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import StarterSheetSignup from '../components/StarterSheetSignup.astro';
-import { DISCOVERY_URL, DISCOVERY_LABEL, RESEARCH_PAGE } from '../config/site';
+import { DISCOVERY_URL, DISCOVERY_LABEL, RESEARCH_PAGE, PARTNER_INTEREST_URL } from '../config/site';
 import { graph, organization, person } from '../config/schema';
 ---
 
@@ -13,6 +13,21 @@ import { graph, organization, person } from '../config/schema';
   accentColor="teal"
   jsonLd={graph(organization, person)}
 >
+
+  <!-- ─── PARTNER INTEREST BOX (TEMPORARY) ─────────────
+       Added Dec 2026 for the STRG partner call. Delete this section and
+       PARTNER_INTEREST_URL in src/config/site.ts when the call closes. -->
+  <section class="relative z-10 border-b border-teal-DEFAULT/30" style="background: linear-gradient(90deg, rgba(13,158,138,0.16) 0%, rgba(13,158,138,0.06) 100%);">
+    <div class="container-wide py-4 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-center sm:text-left">
+      <p class="text-light text-sm md:text-[1rem] leading-relaxed">
+        <span class="font-semibold text-teal-light">Now inviting partners.</span>
+        Interested in partnering with Strategic Transformations Readiness Group? Tell us about yourself.
+      </p>
+      <a href={PARTNER_INTEREST_URL} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm !py-2.5 !px-5 shrink-0">
+        Share your interest<span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </div>
+  </section>
 
   <!-- ─── HERO ─────────────────────────────────────── -->
   <section class="relative min-h-[94vh] flex items-center overflow-hidden">
