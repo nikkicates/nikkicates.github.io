@@ -40,6 +40,10 @@ export const READINESS_CIRCLE_UPDATES_URL = 'https://strategic-transformations-r
 // Remove the box in src/pages/index.astro (search "PARTNER INTEREST BOX") when the call closes.
 export const PARTNER_INTEREST_URL = 'https://strategic-transformations-readiness-group.kit.com/partnerinterest';
 
+// Temporary homepage banner line (Dec 2026): Kit sign-up page for The Equipping Window, Season One.
+// Remove the line in src/pages/index.astro (search "EQUIPPING WINDOW LINE") when no longer needed.
+export const EQUIPPING_WINDOW_URL = 'https://strategic-transformations-readiness-group.kit.com/01a7e2c6f0';
+
 // Published Kit page "STRG Friday Newsletter Sign-up 2027" (form 10357017). Linked from the homepage.
 export const NEWSLETTER_URL = 'https://strategic-transformations-readiness-group.kit.com/newsletter';
 
