@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import StarterSheetSignup from '../components/StarterSheetSignup.astro';
-import { DISCOVERY_URL, DISCOVERY_LABEL, RESEARCH_PAGE, PARTNER_INTEREST_URL, NEWSLETTER_URL } from '../config/site';
+import { DISCOVERY_URL, DISCOVERY_LABEL, RESEARCH_PAGE, PARTNER_INTEREST_URL, NEWSLETTER_URL, EQUIPPING_WINDOW_URL } from '../config/site';
 import { graph, organization, person } from '../config/schema';
 ---
 
@@ -25,6 +25,17 @@ import { graph, organization, person } from '../config/schema';
       </p>
       <a href={PARTNER_INTEREST_URL} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm !py-2.5 !px-5 shrink-0">
         Share your interest<span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </div>
+    <!-- EQUIPPING WINDOW LINE (TEMPORARY): added Dec 2026 for the Season One launch.
+         Delete this div and EQUIPPING_WINDOW_URL in src/config/site.ts when no longer needed. -->
+    <div class="container-wide py-4 border-t border-teal-DEFAULT/20 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-center sm:text-left">
+      <p class="text-light text-sm md:text-[1rem] leading-relaxed">
+        <span class="font-semibold text-teal-light">New:</span>
+        The Equipping Window, Season One.
+      </p>
+      <a href={EQUIPPING_WINDOW_URL} target="_blank" rel="noopener noreferrer" class="btn-teal !text-sm !py-2.5 !px-5 shrink-0">
+        Get it here<span class="sr-only"> (opens in a new tab)</span>
       </a>
     </div>
   </section>
