@@ -21,8 +21,9 @@ export const organization = {
 export const person = {
   '@type': 'Person',
   '@id': PERSON_ID,
-  name: 'Nikki Cates Miller',
-  alternateName: 'Nikki Cates',
+  // Professional name first; the academic name stays as alternateName so ORCID and research records still match.
+  name: 'Nikki Cates',
+  alternateName: 'Nikki Cates Miller',
   jobTitle: 'CEO and Founder',
   worksFor: { '@id': ORG_ID },
   url: `${SITE}${RESEARCH_PAGE}`,
