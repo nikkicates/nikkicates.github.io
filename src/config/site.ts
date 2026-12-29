@@ -40,6 +40,13 @@ export const READINESS_CIRCLE_UPDATES_URL = 'https://strategic-transformations-r
 // Remove the box in src/pages/index.astro (search "PARTNER INTEREST BOX") when the call closes.
 export const PARTNER_INTEREST_URL = 'https://strategic-transformations-readiness-group.kit.com/partnerinterest';
 
+// UNMASK Blueprint eBook pages in Kit (live Dec 29, 2026). Replaced the old recalibratehere.com checkout.
+// Vol. 2 has no Kit page yet, so its button still uses the old checkout.
+const KIT_PRODUCTS = 'https://strategic-transformations-readiness-group.kit.com/products';
+export const BOOK_VOL1_URL = `${KIT_PRODUCTS}/unmask-blueprint-vol-1-ebook`;
+export const BOOK_VOL3_URL = `${KIT_PRODUCTS}/unmask-blueprint-vol-3-ebook`;
+export const BOOK_BUNDLE_URL = `${KIT_PRODUCTS}/unmask-blueprint-vol-1-and-3-ebooks`;
+
 // Temporary homepage banner line (Dec 2026): Kit sign-up page for The Equipping Window, Season One.
 // Remove the line in src/pages/index.astro (search "EQUIPPING WINDOW LINE") when no longer needed.
 export const EQUIPPING_WINDOW_URL = 'https://strategic-transformations-readiness-group.kit.com/01a7e2c6f0';
