@@ -41,7 +41,7 @@ export const READINESS_CIRCLE_UPDATES_URL = 'https://strategic-transformations-r
 export const PARTNER_INTEREST_URL = 'https://strategic-transformations-readiness-group.kit.com/partnerinterest';
 
 // UNMASK Blueprint eBook pages in Kit (live Dec 29, 2026). Replaced the old recalibratehere.com checkout.
-// Vol. 2 has no Kit page yet, so its button still uses the old checkout.
+// Vol. 2 has no Kit page yet, so its button reads "Not available" with no link.
 const KIT_PRODUCTS = 'https://strategic-transformations-readiness-group.kit.com/products';
 export const BOOK_VOL1_URL = `${KIT_PRODUCTS}/unmask-blueprint-vol-1-ebook`;
 export const BOOK_VOL3_URL = `${KIT_PRODUCTS}/unmask-blueprint-vol-3-ebook`;
