@@ -1,10 +1,11 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { EQUIPPING_WINDOW_URL } from '../../config/site';
 ---
 
 <Layout
   title="URI - Unbothered Resistance International"
-  description="URI is the ground everything else is built on - faith, and justice as the restoration of right relationship. UNMASK and CHOICE are the frameworks that grow out of it."
+  description="URI is the foundation and lens of my work, and the publishing imprint behind my books, The Equipping Window, and my show. UNMASK and CHOICE grow out of it."
   section="uri"
   accentColor="gold"
 >
@@ -25,9 +26,10 @@ import Layout from '../../layouts/Layout.astro';
           <span class="italic" style="color:#d97706">else</span> grows from.
         </h1>
         <p class="text-muted text-xl leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-10 animate-on-scroll" style="animation-delay:0.1s">
-          URI is the ground I build everything on - faith, and justice as the restoration of
-          right relationship. What you'll actually see and experience are the frameworks that
-          grow out of it: <span class="text-light font-semibold">UNMASK</span> and
+          URI is the foundation and lens of my work: faith, and justice as the restoration of
+          right relationship. It is also my publishing imprint, the home of my books,
+          The Equipping Window, and my show. The frameworks that grow out of it are
+          <span class="text-light font-semibold">UNMASK</span> and
           <span class="text-light font-semibold">CHOICE</span>.
         </p>
         <div class="flex flex-wrap justify-center lg:justify-start gap-4 animate-on-scroll" style="animation-delay:0.2s">
@@ -95,21 +97,70 @@ import Layout from '../../layouts/Layout.astro';
   </section>
 
 
-  <!-- ─── WHERE THIS SHOWS UP (replaces Tiers + Vetting Form) ── -->
+  <!-- ─── THE URI IMPRINT ───────────────────────────────
+       Dec 2026: URI is the foundation, lens and publishing imprint of Nikki's work.
+       It delivers no services, so the GWTC "Community Formation" card and the
+       "formation engagement" call were removed. Restore from git history if needed. -->
   <section id="expressions" class="section-pad relative overflow-hidden" style="background: #0d0718;">
     <div class="absolute inset-0" style="background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(107,33,168,0.07) 0%, transparent 65%);"></div>
     <div class="container-wide relative z-10">
       <div class="text-center mb-12 animate-on-scroll">
-        <span class="uri-tag mb-4 inline-flex">Where This Shows Up</span>
+        <span class="uri-tag mb-4 inline-flex">The URI Imprint</span>
         <h2 class="font-heading text-2xl md:text-3xl text-light">
-          URI isn't booked directly. Its work is.
+          What URI publishes.
         </h2>
         <p class="text-muted mt-3 max-w-xl mx-auto text-sm">
-          Three places URI's lens turns into something you can actually engage with.
+          URI offers no services. It is the imprint my published work carries.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-5xl mx-auto">
+        <div class="card gold-hover flex flex-col gap-4 animate-on-scroll">
+          <span class="uri-tag text-xs mb-1 inline-flex">Books</span>
+          <h3 class="font-heading text-lg text-light font-bold">My Books</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            My books are published under the URI imprint, including the UNMASK Blueprint Series.
+          </p>
+          <a href="/books/" class="btn-outline-gold justify-center !text-sm">
+            See Books
+          </a>
+        </div>
+
+        <div class="card gold-hover flex flex-col gap-4 animate-on-scroll" style="animation-delay:0.1s">
+          <span class="uri-tag text-xs mb-1 inline-flex">Season One</span>
+          <h3 class="font-heading text-lg text-light font-bold">The Equipping Window</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            The Equipping Window is published under the URI imprint.
+          </p>
+          <a href={EQUIPPING_WINDOW_URL} target="_blank" rel="noopener noreferrer" class="btn-outline-gold justify-center !text-sm">
+            Get Season One<span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </div>
+
+        <div class="card gold-hover flex flex-col gap-4 animate-on-scroll" style="animation-delay:0.2s">
+          <span class="uri-tag text-xs mb-1 inline-flex">Show</span>
+          <h3 class="font-heading text-lg text-light font-bold">My Show</h3>
+          <p class="text-muted text-sm leading-relaxed flex-1">
+            My show is published under the URI imprint.
+          </p>
+          <span class="text-muted text-xs text-center pt-1">More on this soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── WHERE THE LENS SHOWS UP ──────────────────── -->
+  <section class="section-pad relative overflow-hidden" style="background: #100820;">
+    <div class="container-wide relative z-10">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="uri-tag mb-4 inline-flex">Where the Lens Shows Up</span>
+        <h2 class="font-heading text-2xl md:text-3xl text-light">
+          URI isn't booked directly. Its lens shapes the work.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
         <div class="card gold-hover flex flex-col gap-4 animate-on-scroll">
           <span class="uri-tag text-xs mb-1 inline-flex">Speaking &amp; Training</span>
           <h3 class="font-heading text-lg text-light font-bold">Strategic Transformations Readiness Group</h3>
@@ -123,16 +174,6 @@ import Layout from '../../layouts/Layout.astro';
         </div>
 
         <div class="card gold-hover flex flex-col gap-4 animate-on-scroll" style="animation-delay:0.1s">
-          <span class="uri-tag text-xs mb-1 inline-flex">Community Formation</span>
-          <h3 class="font-heading text-lg text-light font-bold">GWTC</h3>
-          <p class="text-muted text-sm leading-relaxed flex-1">
-            CHOICE, taught communally through book club and group coaching - URI's lens applied
-            to women processing choice and constraint together.
-          </p>
-          <span class="text-muted text-xs text-center pt-1">More on this soon</span>
-        </div>
-
-        <div class="card gold-hover flex flex-col gap-4 animate-on-scroll" style="animation-delay:0.2s">
           <span class="uri-tag text-xs mb-1 inline-flex">In Formation</span>
           <h3 class="font-heading text-lg text-light font-bold">The Structural Justice Institute</h3>
           <p class="text-muted text-sm leading-relaxed flex-1">
@@ -144,7 +185,7 @@ import Layout from '../../layouts/Layout.astro';
       </div>
 
       <div class="mt-10 text-center animate-on-scroll">
-        <p class="text-muted text-sm">Want to talk about a speaking or formation engagement?</p>
+        <p class="text-muted text-sm">Want to talk about speaking or training?</p>
         <a href="https://bookings.cloud.microsoft/book/STReadinessGroup@strategictransformations.net/" target="_blank" rel="noopener noreferrer" class="btn-gold mt-3 inline-flex">
           Book a Call
         </a>
